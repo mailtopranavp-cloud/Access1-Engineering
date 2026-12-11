@@ -1,10 +1,10 @@
 /**
  * Consolidated Projects for GitHub Pages
- * Generated on: 11/27/2026, 10:27:31 AM
+ * Generated on: 12/11/2026, 3:57:48 PM
  * Total Projects: 13
  */
 
-window.DATA_VERSION = "2026-11-27T06-27-31-706Z";
+window.DATA_VERSION = "2026-12-11T11-57-48-260Z";
 
 window.DEFAULT_PROJECTS = {
   "PH416-Qiddiya Water Theme Park": {
@@ -4806,7 +4806,7 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "10/04/2024",
     "plannedEndDate": "28/03/2025",
     "actualStartDate": "08/01/2025",
-    "presentDate": "20/11/2026",
+    "presentDate": "07/12/2026",
     "periodOfExtension": "20 Months",
     "modelers": [
       {
@@ -4817,11 +4817,19 @@ window.DEFAULT_PROJECTS = {
       }
     ],
     "notes": [
-      "VARI1:New Instructions ALEC-ALC23006-AMI-SLO-MN-05026 & ALEC-ALC23006-AMI-SLO-MN-06144, ALEC-ALC23006-AMI-SLO-MN-06145  are under Preparation",
-      "Zone 1 - Crross Over many Platforms are under Preparation, Awaiting SI In Aconex",
-      "Zone 5 - Crross Over many Platforms are under Preparation, Awaiting SI In Aconex",
-      "Zone 3 - 6 Roof Ladders are Under Preparation, Awaiting SI In Aconex",
-      "Zone 7 - Roof Access Hatch & Ladder are Under Preparation, Awaiting SI In Aconex"
+      "As Built drawings are under preparation",
+      "New Instructions",
+      "VARI1: ALEC-ALC23006-AMI-SLO-MN-06292 - Steel Beam Support Connection Non structural Wall, Stair LR-3.5 are Under Preparation",
+      "VARI2: Zone 3 - Fusion Restaurant - 6Nos. Roof Ladders are Under Preparation, Awaiting SI In Aconex",
+      "VARI3: ALEC-ALC23006-AMI-SLO-MN-06315 _Zone 2 - Theature - Safety Rail to MEP Shafts Modelling Completed awaiting confirmation from ALEC design",
+      "VARI4: Zone 2 - Theature - PL - 2Nos. Display Unit Supports are Under Preparation, Awaiting SI In Aconex",
+      "VARI5: ALEC-ALC23006-AMI-SLO-MN-06314_Zone 3 - Fan Pad Area  Metal Staircase with GRP Grating Awaiting Design Confirmation from ALEC Design",
+      "VARI6: Zone 2 - GL - POD Scooter Sorage Ground - RCP Support are Under Preparation, advance modelling complete awaiting confirmation from ALEC desgn, Awaiting SI In Aconex",
+      "VARI7: Zone 6 -Projection Room Metal Stair and Platform, Awaiting SI In Aconex",
+      "VARI8: Tower - L70 - Access Ladder to Spire Under Preparation, Awaiting SI In Aconex",
+      "VARI9: ALEC-ALC23006-AMI-SLO-MN-06293 - 15nos. Podium MEP Plant Room steel access platform scope of works-Awaiting Commercial Confirmation from ALEC",
+      "VARI10: Landscape Area Surge Tank Floor Access Hatch, Awaiting SI In Aconex",
+      "VARI11: Zone 5 - Cross Over many Platforms are under Preparation, Awaiting SI In Aconex"
     ],
     "history": {
       "2026-09-14": {
@@ -21418,21 +21426,1795 @@ window.DEFAULT_PROJECTS = {
             "status": "Under Preparation"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH462_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "28/03/2025",
+        "periodOfExtension": "20 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 344,
+        "resourceCount": 1,
+        "statusSummary": {
+          "approved": 305,
+          "approvedWithResub": 0,
+          "submitted": 17,
+          "rejected": 2,
+          "underPrep": 4,
+          "pending": 16,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 88.7,
+        "modelers": [
+          {
+            "name": "OSR8 (Prabeen)",
+            "role": "BIM Modeler",
+            "dateOfJoin": "[06/10/2025]",
+            "active": true
+          }
+        ],
+        "notes": [
+          "As Built drawings are under preparation",
+          "New Instructions",
+          "VARI1: ALEC-ALC23006-AMI-SLO-MN-06292 - Steel Beam Support Connection Non structural Wall, Stair LR-3.5 are Under Preparation",
+          "VARI2: Zone 3 - Fusion Restaurant - 6Nos. Roof Ladders are Under Preparation, Awaiting SI In Aconex",
+          "VARI3: ALEC-ALC23006-AMI-SLO-MN-06315 _Zone 2 - Theature - Safety Rail to MEP Shafts Modelling Completed awaiting confirmation from ALEC design",
+          "VARI4: Zone 2 - Theature - PL - 2Nos. Display Unit Supports are Under Preparation, Awaiting SI In Aconex",
+          "VARI5: ALEC-ALC23006-AMI-SLO-MN-06314_Zone 3 - Fan Pad Area  Metal Staircase with GRP Grating Awaiting Design Confirmation from ALEC Design",
+          "VARI6: Zone 2 - GL - POD Scooter Sorage Ground - RCP Support are Under Preparation, advance modelling complete awaiting confirmation from ALEC desgn, Awaiting SI In Aconex",
+          "VARI7: Zone 6 -Projection Room Metal Stair and Platform, Awaiting SI In Aconex",
+          "VARI8: Tower - L70 - Access Ladder to Spire Under Preparation, Awaiting SI In Aconex",
+          "VARI9: ALEC-ALC23006-AMI-SLO-MN-06293 - 15nos. Podium MEP Plant Room steel access platform scope of works-Awaiting Commercial Confirmation from ALEC",
+          "VARI10: Landscape Area Surge Tank Floor Access Hatch, Awaiting SI In Aconex",
+          "VARI11: Zone 5 - Cross Over many Platforms are under Preparation, Awaiting SI In Aconex"
+        ],
+        "projectInCharge": "Dibin Davis",
+        "projectLead": "Muhasil Muhammed",
+        "bimCoordinator": "Ajmal/Shibily",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "10/04/2024",
+        "actualStartDate": "08/01/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50007",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50008",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-GL-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-TWVL-GL-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-ALVL-PL-50014",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDVL-B2-50015",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B1-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-B2-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-B2-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40005",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40006",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40007",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 25,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40008",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40009",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-PL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-PL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40024",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40025",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40026",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40027",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40028",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40029",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40030",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40031",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40032",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40033",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40034",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40035",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40036",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40037",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40038",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40039",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40040",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40041",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40042",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40043",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40044",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40045",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40046",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40047",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40048",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40049",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-PL-40050",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-PL-40051",
+            "status": "Approved"
+          },
+          {
+            "row": 69,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40052",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B1-40053",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40054",
+            "status": "Approved"
+          },
+          {
+            "row": 72,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40055",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40056",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40057",
+            "status": "Approved"
+          },
+          {
+            "row": 75,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40058",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B1-40059",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B1-40060",
+            "status": "Approved"
+          },
+          {
+            "row": 78,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GF-40061",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-ML-40062",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-01-40063",
+            "status": "Approved"
+          },
+          {
+            "row": 81,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-ML-40064",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40065",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40066",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40067",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40068",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40069",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40070",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40071",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40072",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-VL-40072",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40073",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40074",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40074",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40075",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40076",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ5-GL-40077",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ5-GL-40078",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ5-GL-40079",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40080",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ5-GL-40081",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ5-GL-40082",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-PL-40083",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40084",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40085",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-B1-40086",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-B1-40087",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40088",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40089",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40090",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-B1-40091",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-B1-40092",
+            "status": "Approved"
+          },
+          {
+            "row": 112,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40093",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40094",
+            "status": "Approved"
+          },
+          {
+            "row": 114,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40095",
+            "status": "Approved"
+          },
+          {
+            "row": 115,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40096",
+            "status": "Approved"
+          },
+          {
+            "row": 116,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40097",
+            "status": "Approved"
+          },
+          {
+            "row": 117,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40098",
+            "status": "Approved"
+          },
+          {
+            "row": 118,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40099",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-GL-40100",
+            "status": "Approved"
+          },
+          {
+            "row": 120,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-B1-40101",
+            "status": "Approved"
+          },
+          {
+            "row": 121,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40102",
+            "status": "Approved"
+          },
+          {
+            "row": 122,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40103",
+            "status": "Approved"
+          },
+          {
+            "row": 123,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-B1-40104",
+            "status": "Approved"
+          },
+          {
+            "row": 124,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40105",
+            "status": "Approved"
+          },
+          {
+            "row": 125,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40106",
+            "status": "Approved"
+          },
+          {
+            "row": 126,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40107",
+            "status": "Approved"
+          },
+          {
+            "row": 127,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40108",
+            "status": "Approved"
+          },
+          {
+            "row": 128,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-TU-40109",
+            "status": "Approved"
+          },
+          {
+            "row": 129,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40110",
+            "status": "Approved"
+          },
+          {
+            "row": 130,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40111",
+            "status": "Approved"
+          },
+          {
+            "row": 131,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40112",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 132,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40113",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 133,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-VL-40114",
+            "status": "Approved"
+          },
+          {
+            "row": 134,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-VL-40115",
+            "status": "Approved"
+          },
+          {
+            "row": 135,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40116",
+            "status": "Approved"
+          },
+          {
+            "row": 136,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40117",
+            "status": "Approved"
+          },
+          {
+            "row": 137,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ1-GL-40118",
+            "status": "Approved"
+          },
+          {
+            "row": 138,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40119",
+            "status": "Approved"
+          },
+          {
+            "row": 139,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B1-40120",
+            "status": "Approved"
+          },
+          {
+            "row": 140,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40121",
+            "status": "Approved"
+          },
+          {
+            "row": 141,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-01-40122",
+            "status": "Approved"
+          },
+          {
+            "row": 142,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-01-40123",
+            "status": "Approved"
+          },
+          {
+            "row": 143,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40124",
+            "status": "Approved"
+          },
+          {
+            "row": 144,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40125",
+            "status": "Approved"
+          },
+          {
+            "row": 145,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40126",
+            "status": "Approved"
+          },
+          {
+            "row": 146,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40127",
+            "status": "Approved"
+          },
+          {
+            "row": 147,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40128",
+            "status": "Approved"
+          },
+          {
+            "row": 148,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40129",
+            "status": "Approved"
+          },
+          {
+            "row": 149,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40130",
+            "status": "Approved"
+          },
+          {
+            "row": 150,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-B1-40131",
+            "status": "Approved"
+          },
+          {
+            "row": 151,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-01-40132",
+            "status": "Approved"
+          },
+          {
+            "row": 152,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-01-40133",
+            "status": "Approved"
+          },
+          {
+            "row": 153,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40134",
+            "status": "Approved"
+          },
+          {
+            "row": 154,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40135",
+            "status": "Approved"
+          },
+          {
+            "row": 155,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40136",
+            "status": "Approved"
+          },
+          {
+            "row": 156,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40137",
+            "status": "Approved"
+          },
+          {
+            "row": 157,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40138",
+            "status": "Approved"
+          },
+          {
+            "row": 158,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40137",
+            "status": "Approved"
+          },
+          {
+            "row": 159,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-01-40138",
+            "status": "Approved"
+          },
+          {
+            "row": 160,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40140",
+            "status": "Approved"
+          },
+          {
+            "row": 161,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40141",
+            "status": "Approved"
+          },
+          {
+            "row": 162,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40142",
+            "status": "Approved"
+          },
+          {
+            "row": 163,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-01-40143",
+            "status": "Approved"
+          },
+          {
+            "row": 164,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-02-40144",
+            "status": "Approved"
+          },
+          {
+            "row": 165,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-01-40145",
+            "status": "Approved"
+          },
+          {
+            "row": 166,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40146",
+            "status": "Approved"
+          },
+          {
+            "row": 167,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40148",
+            "status": "Approved"
+          },
+          {
+            "row": 168,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B1-40149",
+            "status": "Approved"
+          },
+          {
+            "row": 169,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40150",
+            "status": "Approved"
+          },
+          {
+            "row": 170,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40151",
+            "status": "Approved"
+          },
+          {
+            "row": 171,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B2-40152",
+            "status": "Approved"
+          },
+          {
+            "row": 172,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-B1-40153",
+            "status": "Approved"
+          },
+          {
+            "row": 173,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40154",
+            "status": "Approved"
+          },
+          {
+            "row": 174,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-VL-40155",
+            "status": "Approved"
+          },
+          {
+            "row": 175,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-VL-40156",
+            "status": "Approved"
+          },
+          {
+            "row": 176,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-ML-40157",
+            "status": "Approved"
+          },
+          {
+            "row": 177,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-ML-40158",
+            "status": "Approved"
+          },
+          {
+            "row": 178,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40159",
+            "status": "Approved"
+          },
+          {
+            "row": 179,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40160",
+            "status": "Approved"
+          },
+          {
+            "row": 180,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ1-GL-40161",
+            "status": "Approved"
+          },
+          {
+            "row": 181,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40162",
+            "status": "Approved"
+          },
+          {
+            "row": 182,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40163",
+            "status": "Approved"
+          },
+          {
+            "row": 183,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40164",
+            "status": "Approved"
+          },
+          {
+            "row": 184,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40165",
+            "status": "Approved"
+          },
+          {
+            "row": 185,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-GL-40166",
+            "status": "Approved"
+          },
+          {
+            "row": 186,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-GL-40167",
+            "status": "Approved"
+          },
+          {
+            "row": 187,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-PL-40168",
+            "status": "Approved"
+          },
+          {
+            "row": 188,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-PL-40169",
+            "status": "Approved"
+          },
+          {
+            "row": 189,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40170",
+            "status": "Approved"
+          },
+          {
+            "row": 190,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40171",
+            "status": "Approved"
+          },
+          {
+            "row": 191,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40172",
+            "status": "Approved"
+          },
+          {
+            "row": 192,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40173",
+            "status": "Approved"
+          },
+          {
+            "row": 193,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40174",
+            "status": "Approved"
+          },
+          {
+            "row": 194,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40175",
+            "status": "Approved"
+          },
+          {
+            "row": 195,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40176",
+            "status": "Approved"
+          },
+          {
+            "row": 196,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-01-40177",
+            "status": "Approved"
+          },
+          {
+            "row": 197,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40178",
+            "status": "Approved"
+          },
+          {
+            "row": 198,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40179",
+            "status": "Approved"
+          },
+          {
+            "row": 199,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-GL-40180",
+            "status": "Approved"
+          },
+          {
+            "row": 200,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40181",
+            "status": "Approved"
+          },
+          {
+            "row": 201,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40182",
+            "status": "Approved"
+          },
+          {
+            "row": 202,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40183",
+            "status": "Approved"
+          },
+          {
+            "row": 203,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40184",
+            "status": "Approved"
+          },
+          {
+            "row": 204,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40185",
+            "status": "Approved"
+          },
+          {
+            "row": 205,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40186",
+            "status": "Approved"
+          },
+          {
+            "row": 206,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40187",
+            "status": "Approved"
+          },
+          {
+            "row": 207,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40188",
+            "status": "Approved"
+          },
+          {
+            "row": 208,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40189",
+            "status": "Approved"
+          },
+          {
+            "row": 209,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-VL-40190",
+            "status": "Approved"
+          },
+          {
+            "row": 210,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40191",
+            "status": "Approved"
+          },
+          {
+            "row": 211,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-GL-40192",
+            "status": "Approved"
+          },
+          {
+            "row": 212,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-01-40193",
+            "status": "Approved"
+          },
+          {
+            "row": 213,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40194",
+            "status": "Approved"
+          },
+          {
+            "row": 214,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40195",
+            "status": "Approved"
+          },
+          {
+            "row": 215,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40204",
+            "status": "Approved"
+          },
+          {
+            "row": 216,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-GL-40197",
+            "status": "Approved"
+          },
+          {
+            "row": 217,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40198",
+            "status": "Approved"
+          },
+          {
+            "row": 218,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-TWVL-GL-40199",
+            "status": "Approved"
+          },
+          {
+            "row": 219,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40200",
+            "status": "Approved"
+          },
+          {
+            "row": 220,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40201",
+            "status": "Approved"
+          },
+          {
+            "row": 221,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40202",
+            "status": "Approved"
+          },
+          {
+            "row": 222,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40203",
+            "status": "Approved"
+          },
+          {
+            "row": 223,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40204",
+            "status": "Approved"
+          },
+          {
+            "row": 224,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40205",
+            "status": "Approved"
+          },
+          {
+            "row": 225,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40206",
+            "status": "Approved"
+          },
+          {
+            "row": 226,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40207",
+            "status": "Approved"
+          },
+          {
+            "row": 227,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40208",
+            "status": "Approved"
+          },
+          {
+            "row": 228,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40209",
+            "status": "Approved"
+          },
+          {
+            "row": 229,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40210",
+            "status": "Approved"
+          },
+          {
+            "row": 230,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40211",
+            "status": "Approved"
+          },
+          {
+            "row": 231,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40212",
+            "status": "Approved"
+          },
+          {
+            "row": 232,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40213",
+            "status": "Approved"
+          },
+          {
+            "row": 233,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40214",
+            "status": "Approved"
+          },
+          {
+            "row": 234,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40215",
+            "status": "Approved"
+          },
+          {
+            "row": 235,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40216",
+            "status": "Approved"
+          },
+          {
+            "row": 236,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40217",
+            "status": "Approved"
+          },
+          {
+            "row": 237,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-GL-40218",
+            "status": "Approved"
+          },
+          {
+            "row": 238,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40219",
+            "status": "Approved"
+          },
+          {
+            "row": 239,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40220",
+            "status": "Approved"
+          },
+          {
+            "row": 240,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-PL-40221",
+            "status": "Approved"
+          },
+          {
+            "row": 241,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ5-PL-40222",
+            "status": "Approved"
+          },
+          {
+            "row": 242,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ5-GL-40223",
+            "status": "Approved"
+          },
+          {
+            "row": 243,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40224",
+            "status": "Approved"
+          },
+          {
+            "row": 244,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-GL-40225",
+            "status": "Approved"
+          },
+          {
+            "row": 245,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-01-40226",
+            "status": "Approved"
+          },
+          {
+            "row": 246,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ4-01-40227",
+            "status": "Approved"
+          },
+          {
+            "row": 247,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-RL-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 248,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-RL-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 249,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40001",
+            "status": "Rejected"
+          },
+          {
+            "row": 250,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 251,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 252,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 253,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40005",
+            "status": "Approved"
+          },
+          {
+            "row": 254,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40006",
+            "status": "Approved"
+          },
+          {
+            "row": 255,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-01-40228",
+            "status": "Approved"
+          },
+          {
+            "row": 256,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-ML-40229",
+            "status": "Approved"
+          },
+          {
+            "row": 257,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40230",
+            "status": "Approved"
+          },
+          {
+            "row": 258,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-PL-40231",
+            "status": "Approved"
+          },
+          {
+            "row": 259,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40232",
+            "status": "Approved"
+          },
+          {
+            "row": 260,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40233",
+            "status": "Approved"
+          },
+          {
+            "row": 261,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40234",
+            "status": "Approved"
+          },
+          {
+            "row": 262,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-21-40234",
+            "status": "Approved"
+          },
+          {
+            "row": 263,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40235",
+            "status": "Approved"
+          },
+          {
+            "row": 264,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40236",
+            "status": "Approved"
+          },
+          {
+            "row": 265,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-70-40237",
+            "status": "Approved"
+          },
+          {
+            "row": 266,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40238",
+            "status": "Approved"
+          },
+          {
+            "row": 267,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40239",
+            "status": "Approved"
+          },
+          {
+            "row": 268,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-TWVL-GL-40240",
+            "status": "Approved"
+          },
+          {
+            "row": 269,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-VL-40241",
+            "status": "Approved"
+          },
+          {
+            "row": 270,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-VL-40242",
+            "status": "Approved"
+          },
+          {
+            "row": 271,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-01-40243",
+            "status": "Approved"
+          },
+          {
+            "row": 272,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-GL-40244",
+            "status": "Approved"
+          },
+          {
+            "row": 273,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ5-GL-40245",
+            "status": "Approved"
+          },
+          {
+            "row": 274,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-B1-40246",
+            "status": "Approved"
+          },
+          {
+            "row": 275,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-B1-40247",
+            "status": "Approved"
+          },
+          {
+            "row": 276,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-01-40248",
+            "status": "Approved"
+          },
+          {
+            "row": 277,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40249",
+            "status": "Approved"
+          },
+          {
+            "row": 278,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ5-GL-40250",
+            "status": "Approved"
+          },
+          {
+            "row": 279,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-TWVL-GL-40251",
+            "status": "Approved"
+          },
+          {
+            "row": 280,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40252",
+            "status": "Approved"
+          },
+          {
+            "row": 281,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40253",
+            "status": "Approved"
+          },
+          {
+            "row": 282,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-ML-40254",
+            "status": "Approved"
+          },
+          {
+            "row": 283,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-ML-40255",
+            "status": "Approved"
+          },
+          {
+            "row": 284,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40256",
+            "status": "Approved"
+          },
+          {
+            "row": 285,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40257",
+            "status": "Approved"
+          },
+          {
+            "row": 286,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ1-GL-40258",
+            "status": "Approved"
+          },
+          {
+            "row": 287,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-MVVL-GL-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 288,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-MVVL-GL-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 289,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40259",
+            "status": "Approved"
+          },
+          {
+            "row": 290,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40260",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 291,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40261",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 292,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40263",
+            "status": "Approved"
+          },
+          {
+            "row": 293,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40264",
+            "status": "Approved"
+          },
+          {
+            "row": 294,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40265",
+            "status": "Approved"
+          },
+          {
+            "row": 295,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40266",
+            "status": "Approved"
+          },
+          {
+            "row": 296,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-01-40267",
+            "status": "Rejected"
+          },
+          {
+            "row": 297,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40268",
+            "status": "Approved"
+          },
+          {
+            "row": 298,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40269",
+            "status": "Approved"
+          },
+          {
+            "row": 299,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-GL-40270",
+            "status": "Approved"
+          },
+          {
+            "row": 300,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40271",
+            "status": "Approved"
+          },
+          {
+            "row": 301,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-GL-40272",
+            "status": "Approved"
+          },
+          {
+            "row": 302,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-ML-40273",
+            "status": "Approved"
+          },
+          {
+            "row": 303,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ1-01-40274",
+            "status": "Approved"
+          },
+          {
+            "row": 304,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-ML-40275",
+            "status": "Approved"
+          },
+          {
+            "row": 305,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40276",
+            "status": "Approved"
+          },
+          {
+            "row": 306,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ4-ML-40277",
+            "status": "Approved"
+          },
+          {
+            "row": 307,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-B1-40278",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 308,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-PL-40279",
+            "status": "Approved"
+          },
+          {
+            "row": 309,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-01-40280",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 310,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40281",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 311,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-VL-40282",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 312,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ4-VL-40283",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 313,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-01-40284",
+            "status": "Approved"
+          },
+          {
+            "row": 314,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40285",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 315,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40286",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 316,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40287",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 317,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-PL-40288",
+            "status": "Approved"
+          },
+          {
+            "row": 318,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-GL-40289",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 319,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40290",
+            "status": "Approved"
+          },
+          {
+            "row": 320,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40291",
+            "status": "Approved"
+          },
+          {
+            "row": 321,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-02-40292",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 322,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-02-40293",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 323,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-07-40294",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 324,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-09-40295",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 325,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-GL-40296",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 326,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-GL-40298",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 327,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ7-GL-40299",
+            "status": "Approved"
+          },
+          {
+            "row": 328,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ7-PL-40300",
+            "status": "Approved"
+          },
+          {
+            "row": 329,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-01-40301",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 330,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-PL-40302",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 331,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40303",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 332,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40304",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 333,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40305",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 334,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-GL-40306",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 335,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-01-40307",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 336,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-70-40308",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 337,
+            "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-EXTW-EX-40309",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 338,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40310",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 339,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40312",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 340,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40313",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 341,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40314",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 342,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40315",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 343,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40316",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 344,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ4-ML-40317",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 345,
+            "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ4-ML-40318",
+            "status": "Pending(Notes)"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
-    "totalDwg": 322,
+    "dateOfReport": "07/12/2026",
+    "totalDwg": 344,
     "statusSummary": {
-      "approved": 301,
+      "approved": 305,
       "approvedWithResub": 0,
-      "submitted": 11,
-      "rejected": 1,
-      "underPrep": 9,
-      "pending": 0,
+      "submitted": 17,
+      "rejected": 2,
+      "underPrep": 4,
+      "pending": 16,
       "notStarted": 0,
       "other": 0
     },
-    "completionPct": 93.5,
+    "completionPct": 88.7,
     "drawings": [
       {
         "row": 2,
@@ -21547,7 +23329,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 24,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40007",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 25,
@@ -22031,12 +23813,12 @@ window.DEFAULT_PROJECTS = {
       },
       {
         "row": 121,
-        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40102",
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40102",
         "status": "Approved"
       },
       {
         "row": 122,
-        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-B1-40103",
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-B1-40103",
         "status": "Approved"
       },
       {
@@ -22082,12 +23864,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 131,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40112",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 132,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-B2-40113",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 133,
@@ -22326,7 +24108,7 @@ window.DEFAULT_PROJECTS = {
       },
       {
         "row": 180,
-        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40161",
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ1-GL-40161",
         "status": "Approved"
       },
       {
@@ -22341,12 +24123,12 @@ window.DEFAULT_PROJECTS = {
       },
       {
         "row": 183,
-        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-GL-40164",
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40164",
         "status": "Approved"
       },
       {
         "row": 184,
-        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-PL-40165",
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-PL-40165",
         "status": "Approved"
       },
       {
@@ -22542,7 +24324,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 223,
         "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-P300-PL-40204",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 224,
@@ -22672,7 +24454,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 249,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-P412-GL-40001",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 250,
@@ -22742,7 +24524,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 263,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40235",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 264,
@@ -22852,7 +24634,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 285,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40257",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 286,
@@ -22877,17 +24659,17 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 290,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40260",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 291,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40261",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 292,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-GL-40263",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 293,
@@ -22977,7 +24759,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 310,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40281",
-        "status": "Under Preparation"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 311,
@@ -22992,32 +24774,32 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 313,
         "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-01-40284",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 314,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40285",
-        "status": "Under Preparation"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 315,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ1-01-40286",
-        "status": "Under Preparation"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 316,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-GL-40287",
-        "status": "Under Preparation"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 317,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-PL-40288",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 318,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ7-GL-40289",
-        "status": "Under Preparation"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 319,
@@ -23027,7 +24809,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 320,
         "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40291",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 321,
@@ -23041,8 +24823,118 @@ window.DEFAULT_PROJECTS = {
       },
       {
         "row": 323,
-        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ3-01-40294",
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-07-40294",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 324,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-09-40295",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 325,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-GL-40296",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 326,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ6-GL-40298",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 327,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ7-GL-40299",
+        "status": "Approved"
+      },
+      {
+        "row": 328,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ7-PL-40300",
+        "status": "Approved"
+      },
+      {
+        "row": 329,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-01-40301",
         "status": "Under Preparation"
+      },
+      {
+        "row": 330,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-PL-40302",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 331,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-VL-40303",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 332,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-PL-40304",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 333,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ2-ML-40305",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 334,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ2-GL-40306",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 335,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-PDZ6-01-40307",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 336,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-TWVL-70-40308",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 337,
+        "drawingNo": "WAMI-MC13-AC1-SDW-AR-MW-EXTW-EX-40309",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 338,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40310",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 339,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40312",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 340,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40313",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 341,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40314",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 342,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40315",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 343,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ3-ML-40316",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 344,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ4-ML-40317",
+        "status": "Pending(Notes)"
+      },
+      {
+        "row": 345,
+        "drawingNo": "WAMI-MC13-AC1-SDW-SS-MW-PDZ4-ML-40318",
+        "status": "Pending(Notes)"
       }
     ]
   },
@@ -23059,8 +24951,8 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "01/11/2025",
     "plannedEndDate": "12/09/2025",
     "actualStartDate": "04/04/2026",
-    "presentDate": "20/11/2026",
-    "periodOfExtension": "14 Months",
+    "presentDate": "07/12/2026",
+    "periodOfExtension": "15 Months",
     "modelers": [
       {
         "name": "OSR1(Abhiram)",
@@ -23073,7 +24965,7 @@ window.DEFAULT_PROJECTS = {
       "Based on the comments received in the access panel material submittal rejection document, the typical drawings for single and double door access panels must be revised and resubmitted.",
       "The double door access panel layout needs to be resubmitted after typical drawings released",
       "VARI1: Edge protection for MEP Steps to all level - Shop drawing completed (6 Sheets), Ladder and Platform - Shop drawings going on. (2 sheets added)",
-      "VAR2: The Railing for all staircases first landing (10- sheet may add on)"
+      "VAR2: The Railing for all staircases first landing (10- sheet may add on)- (based on the RFI response, the first‑landing railing is required only for staircase 08. therefore, 9 out of the 10 submitted sheets have been removed from the drawing schedule.)"
     ],
     "history": {
       "2026-09-14": {
@@ -30124,21 +32016,634 @@ window.DEFAULT_PROJECTS = {
             "status": "Rejected"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH481_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "12/09/2025",
+        "periodOfExtension": "15 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 115,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 111,
+          "approvedWithResub": 1,
+          "submitted": 3,
+          "rejected": 0,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 96.5,
+        "modelers": [],
+        "notes": [
+          "Based on the comments received in the access panel material submittal rejection document, the typical drawings for single and double door access panels must be revised and resubmitted.",
+          "The double door access panel layout needs to be resubmitted after typical drawings released",
+          "VARI1: Edge protection for MEP Steps to all level - Shop drawing completed (6 Sheets), Ladder and Platform - Shop drawings going on. (2 sheets added)",
+          "VAR2: The Railing for all staircases first landing (10- sheet may add on)- (based on the RFI response, the first‑landing railing is required only for staircase 08. therefore, 9 out of the 10 submitted sheets have been removed from the drawing schedule.)"
+        ],
+        "projectInCharge": "Noufal",
+        "projectLead": "Muhasil Muhammed",
+        "bimCoordinator": "Ajmal",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "01/11/2025",
+        "actualStartDate": "04/04/2026",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528008",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528009",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528010",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528012",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528017",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528018",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 13,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428001",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428002",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428003",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428004",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428005",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428006",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428007",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428008",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428009",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428010",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428011",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428012",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428017",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428018",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428019",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428020",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428022",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428023",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428024",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428025",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428026",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428027",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428028",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428029",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428030",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428031",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428032",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428033",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428034",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428035",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428036",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428041",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428045",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428046",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428047",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428048",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428049",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428050",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428051",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428052",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428053",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428054",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428055",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428056",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428057",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428058",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428059",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428060",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428061",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428062",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428063",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428064",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428065",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428066",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428067",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428068",
+            "status": "Approved"
+          },
+          {
+            "row": 69,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428069",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428070",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428071",
+            "status": "Approved"
+          },
+          {
+            "row": 72,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428072",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428073",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428074",
+            "status": "Approved"
+          },
+          {
+            "row": 75,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428075",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428076",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428077",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 78,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428078",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428079",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 80,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428080",
+            "status": "Approved"
+          },
+          {
+            "row": 81,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428081",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428082",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428083",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428085",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428086",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428087",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528020",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428088",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428089",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428090",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428091",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428092",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428093",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428094",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428095",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428096",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428097",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428098",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428099",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428100",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428101",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428102",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428103",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428104",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428105",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428106",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428107",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428108",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428109",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428110",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428111",
+            "status": "Approved"
+          },
+          {
+            "row": 112,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428112",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428113",
+            "status": "Approved"
+          },
+          {
+            "row": 114,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428114",
+            "status": "Approved"
+          },
+          {
+            "row": 115,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528019",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 116,
+            "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428122",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
-    "totalDwg": 124,
+    "dateOfReport": "07/12/2026",
+    "totalDwg": 115,
     "statusSummary": {
-      "approved": 110,
+      "approved": 111,
       "approvedWithResub": 1,
       "submitted": 3,
-      "rejected": 10,
+      "rejected": 0,
       "underPrep": 0,
       "pending": 0,
       "notStarted": 0,
       "other": 0
     },
-    "completionPct": 88.7,
+    "completionPct": 96.5,
     "drawings": [
       {
         "row": 2,
@@ -30193,7 +32698,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 12,
         "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-528018",
-        "status": "Rejected"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 13,
@@ -30712,53 +33217,8 @@ window.DEFAULT_PROJECTS = {
       },
       {
         "row": 116,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428115",
-        "status": "Rejected"
-      },
-      {
-        "row": 117,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428116",
-        "status": "Rejected"
-      },
-      {
-        "row": 118,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428117",
-        "status": "Rejected"
-      },
-      {
-        "row": 119,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428118",
-        "status": "Rejected"
-      },
-      {
-        "row": 120,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428119",
-        "status": "Rejected"
-      },
-      {
-        "row": 121,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428120",
-        "status": "Rejected"
-      },
-      {
-        "row": 122,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428121",
-        "status": "Rejected"
-      },
-      {
-        "row": 123,
         "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428122",
-        "status": "Submitted/Under Review"
-      },
-      {
-        "row": 124,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428123",
-        "status": "Rejected"
-      },
-      {
-        "row": 125,
-        "drawingNo": "P-0001-PH01-D01-01A001-ALEC-SDR-ARC-428124",
-        "status": "Rejected"
+        "status": "Approved"
       }
     ]
   },
@@ -30775,8 +33235,8 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "05/04/2026",
     "plannedEndDate": "19/08/2026",
     "actualStartDate": "05/04/2026",
-    "presentDate": "20/11/2026",
-    "periodOfExtension": "3 Months",
+    "presentDate": "07/12/2026",
+    "periodOfExtension": "4 Months",
     "modelers": [],
     "notes": [
       "20 drawings remaining to complete the engineering, excluding Variations.",
@@ -44763,15 +47223,1381 @@ window.DEFAULT_PROJECTS = {
             "status": "Approved"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH486_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "19/08/2026",
+        "periodOfExtension": "4 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 266,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 221,
+          "approvedWithResub": 14,
+          "submitted": 3,
+          "rejected": 12,
+          "underPrep": 1,
+          "pending": 15,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 83.1,
+        "modelers": [],
+        "notes": [
+          "20 drawings remaining to complete the engineering, excluding Variations.",
+          "VARI1: Waiting for commercial instructions to proceed with the variations."
+        ],
+        "projectInCharge": "Noufal/Rejoe",
+        "projectLead": "Pranav Prasad",
+        "bimCoordinator": "Abhishek G",
+        "projectDc": "Rustum",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "05/04/2026",
+        "actualStartDate": "05/04/2026",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00010",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 10,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00014",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 12,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00019",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00014",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00016",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 32,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00017",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00014",
+            "status": "Rejected"
+          },
+          {
+            "row": 47,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00015",
+            "status": "Rejected"
+          },
+          {
+            "row": 48,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00003",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 52,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00005",
+            "status": "Rejected"
+          },
+          {
+            "row": 54,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00017",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00014",
+            "status": "Rejected"
+          },
+          {
+            "row": 66,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00019",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00020",
+            "status": "Rejected"
+          },
+          {
+            "row": 69,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00003",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 72,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 75,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 78,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00017",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 81,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00018",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 82,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00019",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 83,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00020",
+            "status": "Rejected"
+          },
+          {
+            "row": 84,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00021",
+            "status": "Rejected"
+          },
+          {
+            "row": 85,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00022",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00023",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00024",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00025",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00014",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00017",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 107,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00019",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00020",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00021",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00022",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00023",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 112,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00024",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 113,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 114,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 115,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00009",
+            "status": "Rejected"
+          },
+          {
+            "row": 116,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00010",
+            "status": "Rejected"
+          },
+          {
+            "row": 117,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00011",
+            "status": "Rejected"
+          },
+          {
+            "row": 118,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00013",
+            "status": "Rejected"
+          },
+          {
+            "row": 120,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00014",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 121,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00015",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 122,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00016",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 123,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00017",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 124,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00018",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 125,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00019",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 126,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00020",
+            "status": "Approved"
+          },
+          {
+            "row": 127,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00021",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 128,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00022",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 129,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00023",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 130,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00024",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 131,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00027",
+            "status": "Approved"
+          },
+          {
+            "row": 132,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00028",
+            "status": "Approved"
+          },
+          {
+            "row": 133,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00029",
+            "status": "Approved"
+          },
+          {
+            "row": 134,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00030",
+            "status": "Approved"
+          },
+          {
+            "row": 135,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00031",
+            "status": "Approved"
+          },
+          {
+            "row": 136,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00032",
+            "status": "Approved"
+          },
+          {
+            "row": 137,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00033",
+            "status": "Approved"
+          },
+          {
+            "row": 138,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00035",
+            "status": "Approved"
+          },
+          {
+            "row": 139,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00036",
+            "status": "Approved"
+          },
+          {
+            "row": 140,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00037",
+            "status": "Approved"
+          },
+          {
+            "row": 141,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00038",
+            "status": "Approved"
+          },
+          {
+            "row": 142,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00039",
+            "status": "Approved"
+          },
+          {
+            "row": 143,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00040",
+            "status": "Approved"
+          },
+          {
+            "row": 144,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00041",
+            "status": "Approved"
+          },
+          {
+            "row": 145,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00042",
+            "status": "Approved"
+          },
+          {
+            "row": 146,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00043",
+            "status": "Approved"
+          },
+          {
+            "row": 147,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00044",
+            "status": "Approved"
+          },
+          {
+            "row": 148,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00045",
+            "status": "Approved"
+          },
+          {
+            "row": 149,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00046",
+            "status": "Approved"
+          },
+          {
+            "row": 150,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00047",
+            "status": "Approved"
+          },
+          {
+            "row": 151,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00048",
+            "status": "Approved"
+          },
+          {
+            "row": 152,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00049",
+            "status": "Approved"
+          },
+          {
+            "row": 153,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00050",
+            "status": "Approved"
+          },
+          {
+            "row": 154,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00051",
+            "status": "Approved"
+          },
+          {
+            "row": 155,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00052",
+            "status": "Approved"
+          },
+          {
+            "row": 156,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00053",
+            "status": "Approved"
+          },
+          {
+            "row": 157,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00054",
+            "status": "Approved"
+          },
+          {
+            "row": 158,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00055",
+            "status": "Approved"
+          },
+          {
+            "row": 159,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00056",
+            "status": "Approved"
+          },
+          {
+            "row": 160,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00057",
+            "status": "Approved"
+          },
+          {
+            "row": 161,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00058",
+            "status": "Approved"
+          },
+          {
+            "row": 162,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00059",
+            "status": "Approved"
+          },
+          {
+            "row": 163,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00060",
+            "status": "Approved"
+          },
+          {
+            "row": 164,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00061",
+            "status": "Approved"
+          },
+          {
+            "row": 165,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00062",
+            "status": "Approved"
+          },
+          {
+            "row": 166,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00063",
+            "status": "Approved"
+          },
+          {
+            "row": 167,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00064",
+            "status": "Approved"
+          },
+          {
+            "row": 168,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00065",
+            "status": "Approved"
+          },
+          {
+            "row": 169,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00066",
+            "status": "Approved"
+          },
+          {
+            "row": 170,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00067",
+            "status": "Approved"
+          },
+          {
+            "row": 171,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00068",
+            "status": "Approved"
+          },
+          {
+            "row": 172,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00069",
+            "status": "Approved"
+          },
+          {
+            "row": 173,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00070",
+            "status": "Approved"
+          },
+          {
+            "row": 174,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00071",
+            "status": "Approved"
+          },
+          {
+            "row": 175,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00072",
+            "status": "Approved"
+          },
+          {
+            "row": 176,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00073",
+            "status": "Approved"
+          },
+          {
+            "row": 177,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00074",
+            "status": "Approved"
+          },
+          {
+            "row": 178,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00075",
+            "status": "Approved"
+          },
+          {
+            "row": 179,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00076",
+            "status": "Approved"
+          },
+          {
+            "row": 180,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00077",
+            "status": "Approved"
+          },
+          {
+            "row": 181,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00078",
+            "status": "Approved"
+          },
+          {
+            "row": 182,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00079",
+            "status": "Approved"
+          },
+          {
+            "row": 183,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00080",
+            "status": "Approved"
+          },
+          {
+            "row": 184,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00081",
+            "status": "Approved"
+          },
+          {
+            "row": 185,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00082",
+            "status": "Approved"
+          },
+          {
+            "row": 186,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00083",
+            "status": "Approved"
+          },
+          {
+            "row": 187,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00084",
+            "status": "Approved"
+          },
+          {
+            "row": 188,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00085",
+            "status": "Approved"
+          },
+          {
+            "row": 189,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00086",
+            "status": "Approved"
+          },
+          {
+            "row": 190,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00087",
+            "status": "Approved"
+          },
+          {
+            "row": 191,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00089",
+            "status": "Approved"
+          },
+          {
+            "row": 192,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00090",
+            "status": "Approved"
+          },
+          {
+            "row": 193,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00091",
+            "status": "Approved"
+          },
+          {
+            "row": 194,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00092",
+            "status": "Approved"
+          },
+          {
+            "row": 195,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00093",
+            "status": "Approved"
+          },
+          {
+            "row": 196,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00094",
+            "status": "Approved"
+          },
+          {
+            "row": 197,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00095",
+            "status": "Approved"
+          },
+          {
+            "row": 198,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 199,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 200,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 201,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 202,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 203,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 204,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 205,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 206,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 207,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 208,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 209,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 210,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 211,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 212,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 213,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 214,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 215,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 216,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00014",
+            "status": "Approved"
+          },
+          {
+            "row": 217,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 218,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 219,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00017",
+            "status": "Approved"
+          },
+          {
+            "row": 220,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 221,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00022",
+            "status": "Approved"
+          },
+          {
+            "row": 222,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00023",
+            "status": "Approved"
+          },
+          {
+            "row": 223,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00024",
+            "status": "Approved"
+          },
+          {
+            "row": 224,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00025",
+            "status": "Approved"
+          },
+          {
+            "row": 225,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00026",
+            "status": "Approved"
+          },
+          {
+            "row": 226,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00027",
+            "status": "Approved"
+          },
+          {
+            "row": 227,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00028",
+            "status": "Approved"
+          },
+          {
+            "row": 228,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00029",
+            "status": "Approved"
+          },
+          {
+            "row": 229,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00030",
+            "status": "Approved"
+          },
+          {
+            "row": 230,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00031",
+            "status": "Approved"
+          },
+          {
+            "row": 231,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00041",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 232,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00042",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 233,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00043",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 234,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00044",
+            "status": "Approved"
+          },
+          {
+            "row": 235,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00045",
+            "status": "Approved"
+          },
+          {
+            "row": 236,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00046",
+            "status": "Approved"
+          },
+          {
+            "row": 237,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00047",
+            "status": "Approved"
+          },
+          {
+            "row": 238,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00048",
+            "status": "Approved"
+          },
+          {
+            "row": 239,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00049",
+            "status": "Approved"
+          },
+          {
+            "row": 240,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00050",
+            "status": "Approved"
+          },
+          {
+            "row": 241,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00051",
+            "status": "Approved"
+          },
+          {
+            "row": 242,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00052",
+            "status": "Approved"
+          },
+          {
+            "row": 243,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00053",
+            "status": "Approved"
+          },
+          {
+            "row": 244,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00054",
+            "status": "Approved"
+          },
+          {
+            "row": 245,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00055",
+            "status": "Approved"
+          },
+          {
+            "row": 246,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00056",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 247,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00057",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 248,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00058",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 249,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00059",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 250,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00060",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 251,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00061",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 252,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00062",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 253,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00063",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 254,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 255,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 256,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 257,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 258,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 259,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 260,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 261,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 262,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 263,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 264,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 265,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00011",
+            "status": "Rejected"
+          },
+          {
+            "row": 266,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00014",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 267,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00015",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
+    "dateOfReport": "07/12/2026",
     "totalDwg": 266,
     "statusSummary": {
       "approved": 221,
       "approvedWithResub": 14,
-      "submitted": 4,
-      "rejected": 11,
+      "submitted": 3,
+      "rejected": 12,
       "underPrep": 1,
       "pending": 15,
       "notStarted": 0,
@@ -44927,12 +48753,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 31,
         "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00016",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 32,
         "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00017",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 33,
@@ -45112,7 +48938,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 68,
         "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00020",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 69,
@@ -63035,7 +66861,7 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "10/05/2025",
     "plannedEndDate": "26/11/2025",
     "actualStartDate": "10/05/2025",
-    "presentDate": "20/11/2026",
+    "presentDate": "07/12/2026",
     "periodOfExtension": "12 Months",
     "modelers": [
       {
@@ -63046,8 +66872,9 @@ window.DEFAULT_PROJECTS = {
       }
     ],
     "notes": [
-      "Zone T Level 1 TOILET passag instruction Pending",
-      "VARI1: The total number of shop drawings may increase based on the upcoming ALEC RFIs and new SI instructions."
+      "Model updation as per Latest Coordinated model Changes",
+      "New Instructions",
+      "VARI1: Zone 1 X-Ray Room 1-G- 072, Awaiting Site instructions"
     ],
     "history": {
       "2026-09-19": {
@@ -85775,21 +89602,2165 @@ window.DEFAULT_PROJECTS = {
             "status": "Approved"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH492_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "26/11/2025",
+        "periodOfExtension": "12 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 420,
+        "resourceCount": 1,
+        "statusSummary": {
+          "approved": 404,
+          "approvedWithResub": 0,
+          "submitted": 16,
+          "rejected": 0,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 96.2,
+        "modelers": [
+          {
+            "name": "OSR6 (Nijo)",
+            "role": "BIM Modeler",
+            "dateOfJoin": "[22/08/2025]",
+            "active": true
+          }
+        ],
+        "notes": [
+          "Model updation as per Latest Coordinated model Changes",
+          "New Instructions",
+          "VARI1: Zone 1 X-Ray Room 1-G- 072, Awaiting Site instructions"
+        ],
+        "projectInCharge": "Dibin Davis",
+        "projectLead": "Muhasil Muhammed",
+        "bimCoordinator": "Ajmal",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "10/05/2025",
+        "actualStartDate": "10/05/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDVL-B2-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDVL-B2-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDVL-B2-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDVL-B2-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDVL-B2-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDVL-B2-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50007",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50008",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 15,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B2-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-B1-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-GL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ3-VL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B2-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B2-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B2-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B2-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B2-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B1-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B1-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-B1-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-GL-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 69,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-VL-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 72,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-VL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-VL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-VL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 75,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-CK-PDZ4-VL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 78,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 81,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40024",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40025",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40026",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40027",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40028",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40029",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40030",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40031",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40032",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40033",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40034",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40035",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40036",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40037",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-GL-40038",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-VL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-VL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-VL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-VL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-VL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-VL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-ML-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 112,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-ML-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-ML-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 114,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-ML-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 115,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ1-01-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 116,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 117,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 118,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-B1-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 120,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 121,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-B1-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 122,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 123,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 124,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 125,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 126,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 127,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 128,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 129,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 130,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 131,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 132,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 133,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 134,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 135,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 136,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40024",
+            "status": "Approved"
+          },
+          {
+            "row": 137,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-VL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 138,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-VL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 139,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-PL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 140,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 141,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-PL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 142,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-PL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 143,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-PL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 144,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-PL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 145,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-ML-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 146,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-ML-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 147,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-ML-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 148,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-ML-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 149,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-ML-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 150,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-P600-ML-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 151,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-01-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 152,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B2-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 153,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 154,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 155,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 156,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 157,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 158,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 159,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 160,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 161,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 162,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 163,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 164,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 165,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 166,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 167,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 168,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 169,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 170,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 171,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 172,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 173,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 174,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40024",
+            "status": "Approved"
+          },
+          {
+            "row": 175,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40025",
+            "status": "Approved"
+          },
+          {
+            "row": 176,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40026",
+            "status": "Approved"
+          },
+          {
+            "row": 177,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40027",
+            "status": "Approved"
+          },
+          {
+            "row": 178,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40028",
+            "status": "Approved"
+          },
+          {
+            "row": 179,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40029",
+            "status": "Approved"
+          },
+          {
+            "row": 180,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40030",
+            "status": "Approved"
+          },
+          {
+            "row": 181,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40032",
+            "status": "Approved"
+          },
+          {
+            "row": 182,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40033",
+            "status": "Approved"
+          },
+          {
+            "row": 183,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40034",
+            "status": "Approved"
+          },
+          {
+            "row": 184,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40037",
+            "status": "Approved"
+          },
+          {
+            "row": 185,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-VL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 186,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 187,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 188,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 189,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 190,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 191,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 192,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 193,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 194,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 195,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 196,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 197,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 198,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 199,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 200,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40024",
+            "status": "Approved"
+          },
+          {
+            "row": 201,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40025",
+            "status": "Approved"
+          },
+          {
+            "row": 202,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40026",
+            "status": "Approved"
+          },
+          {
+            "row": 203,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40027",
+            "status": "Approved"
+          },
+          {
+            "row": 204,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40028",
+            "status": "Approved"
+          },
+          {
+            "row": 205,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40029",
+            "status": "Approved"
+          },
+          {
+            "row": 206,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-PL-40035",
+            "status": "Approved"
+          },
+          {
+            "row": 207,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-ML-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 208,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-ML-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 209,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-ML-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 210,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 211,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 212,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 213,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 214,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 215,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 216,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 217,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 218,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 219,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 220,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 221,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 222,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 223,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 224,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-B2-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 225,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 226,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 227,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 228,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 229,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 230,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 231,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 232,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 233,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 234,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 235,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 236,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 237,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-GL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 238,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-VL-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 239,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-PL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 240,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 241,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-PL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 242,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-PL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 243,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-ML-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 244,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-ML-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 245,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-ML-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 246,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-ML-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 247,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-ML-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 248,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 249,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 250,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 251,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-GL-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 252,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-GL-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 253,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 254,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 255,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 256,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-PL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 257,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 258,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-PL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 259,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-PL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 260,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 261,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 262,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 263,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 264,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 265,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 266,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 267,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 268,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 269,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 270,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 271,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 272,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 273,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 274,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40025",
+            "status": "Approved"
+          },
+          {
+            "row": 275,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40026",
+            "status": "Approved"
+          },
+          {
+            "row": 276,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-GL-40030",
+            "status": "Approved"
+          },
+          {
+            "row": 277,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-PL-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 278,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 279,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ6-ML-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 280,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 281,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 282,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 283,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-GL-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 284,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-GL-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 285,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-GL-40012",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 286,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-PL-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 287,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-PL-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 288,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B2-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 289,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B2-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 290,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B2-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 291,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B2-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 292,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B2-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 293,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-B1-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 294,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ7-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 295,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 296,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 297,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 298,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 299,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 300,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 301,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 302,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-B1-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 303,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 304,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 305,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 306,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 307,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 308,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 309,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 310,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 311,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 312,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 313,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 314,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 315,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 316,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40023",
+            "status": "Approved"
+          },
+          {
+            "row": 317,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40024",
+            "status": "Approved"
+          },
+          {
+            "row": 318,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40025",
+            "status": "Approved"
+          },
+          {
+            "row": 319,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40026",
+            "status": "Approved"
+          },
+          {
+            "row": 320,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40027",
+            "status": "Approved"
+          },
+          {
+            "row": 321,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-GL-40028",
+            "status": "Approved"
+          },
+          {
+            "row": 322,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-PL-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 323,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-PL-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 324,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 325,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 326,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 327,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 328,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 329,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 330,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 331,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-ML-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 332,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 333,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 334,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 335,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 336,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 337,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 338,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40016",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 339,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40017",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 340,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 341,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 342,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 343,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-02-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 344,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-02-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 345,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-02-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 346,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 347,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 348,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 349,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 350,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50014",
+            "status": "Approved"
+          },
+          {
+            "row": 351,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50015",
+            "status": "Approved"
+          },
+          {
+            "row": 352,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-50016",
+            "status": "Approved"
+          },
+          {
+            "row": 353,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-03-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 354,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-04-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 355,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-05-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 356,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-05-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 357,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-05-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 358,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-05-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 359,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-06-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 360,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-06-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 361,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-06-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 362,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-06-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 363,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-06-50014",
+            "status": "Approved"
+          },
+          {
+            "row": 364,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-07-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 365,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-07-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 366,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-07-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 367,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-07-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 368,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-09-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 369,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-09-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 370,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-09-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 371,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-09-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 372,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-10-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 373,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-11-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 374,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-14-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 375,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-16-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 376,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-32-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 377,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-34-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 378,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-34-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 379,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-34-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 380,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-34-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 381,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-34-50014",
+            "status": "Approved"
+          },
+          {
+            "row": 382,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-36-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 383,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-36-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 384,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-36-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 385,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-36-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 386,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-32-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 387,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-32-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 388,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-32-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 389,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-32-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 390,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-37-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 391,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-37-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 392,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-37-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 393,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-37-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 394,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-37-50014",
+            "status": "Approved"
+          },
+          {
+            "row": 395,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-38-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 396,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-38-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 397,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-38-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 398,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-38-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 399,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-39-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 400,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-39-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 401,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-39-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 402,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-39-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 403,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-39-50014",
+            "status": "Approved"
+          },
+          {
+            "row": 404,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-67-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 405,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-68-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 406,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-68-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 407,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-68-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 408,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-68-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 409,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-68-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 410,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-69-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 411,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-69-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 412,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-69-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 413,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-69-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 414,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-69-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 415,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-69-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 416,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-21-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 417,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-70-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 418,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-ALVL-B2-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 419,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-B1-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 420,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-B1-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 421,
+            "drawingNo": "`WAMI-PS43-AC1-SDW-AR-MW-PDZ3-GL-40031",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
+    "dateOfReport": "07/12/2026",
     "totalDwg": 420,
     "statusSummary": {
-      "approved": 398,
+      "approved": 404,
       "approvedWithResub": 0,
-      "submitted": 22,
+      "submitted": 16,
       "rejected": 0,
       "underPrep": 0,
       "pending": 0,
       "notStarted": 0,
       "other": 0
     },
-    "completionPct": 94.8,
+    "completionPct": 96.2,
     "drawings": [
       {
         "row": 2,
@@ -86399,7 +92370,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 123,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40011",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 124,
@@ -86414,12 +92385,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 126,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40014",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 127,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ2-GL-40015",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 128,
@@ -86834,12 +92805,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 210,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40010",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 211,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ3-01-40011",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 212,
@@ -86984,7 +92955,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 240,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ4-PL-40011",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 241,
@@ -87064,12 +93035,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 256,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-PL-40010",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 257,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-PDZ5-PL-40011",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 258,
@@ -87474,12 +93445,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 338,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40016",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 339,
         "drawingNo": "WAMI-PS43-AC1-SDW-AR-MW-TWVL-01-40017",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 340,
@@ -87906,8 +93877,8 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "10/10/2025",
     "plannedEndDate": "20/01/2026",
     "actualStartDate": "10/10/2025",
-    "presentDate": "20/11/2026",
-    "periodOfExtension": "10 Months",
+    "presentDate": "07/12/2026",
+    "periodOfExtension": "11 Months",
     "modelers": [
       {
         "name": "OSR3 (Shasina)",
@@ -87924,7 +93895,9 @@ window.DEFAULT_PROJECTS = {
     ],
     "notes": [
       "ELV Gate package rejected by the consultant due to lack of MTS approval.",
-      "LOD400 model resubmissions have started as per the instructions from ALEC."
+      "As-built drawings started. No. 10 Ready for submission.",
+      "3 Approved MMW drawings revised & resubmitted due to changes in ALEC STR model",
+      "Pedestrian gate drawings are being revised based on the latest updates from ALEC."
     ],
     "history": {
       "2026-09-19": {
@@ -99054,21 +105027,962 @@ window.DEFAULT_PROJECTS = {
             "status": "Under Preparation"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH497_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "20/01/2026",
+        "periodOfExtension": "11 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 178,
+        "resourceCount": 2,
+        "statusSummary": {
+          "approved": 116,
+          "approvedWithResub": 0,
+          "submitted": 34,
+          "rejected": 18,
+          "underPrep": 7,
+          "pending": 0,
+          "notStarted": 3,
+          "other": 0
+        },
+        "completionPct": 65.2,
+        "modelers": [
+          {
+            "name": "OSR3 (Shasina)",
+            "role": "BIM Modeler",
+            "dateOfJoin": "[25/04/2025]",
+            "active": true
+          },
+          {
+            "name": "OSR5 (Vishnu)",
+            "role": "BIM Modeler",
+            "dateOfJoin": "[29/01/2026]",
+            "active": true
+          }
+        ],
+        "notes": [
+          "ELV Gate package rejected by the consultant due to lack of MTS approval.",
+          "As-built drawings started. No. 10 Ready for submission.",
+          "3 Approved MMW drawings revised & resubmitted due to changes in ALEC STR model",
+          "Pedestrian gate drawings are being revised based on the latest updates from ALEC."
+        ],
+        "projectInCharge": "Rejoe/Ali Hashmi/Rob",
+        "projectLead": "Pranav Prasad",
+        "bimCoordinator": "Pranav Prasad",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "10/10/2025",
+        "actualStartDate": "10/10/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-000-AR-915001",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-000-AR-915002",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915004",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915005",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915006",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915007",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915008",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915009",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915010",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915011",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-000-AR-915003",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "SG1-AC1-SD-AN01-GF-EX1-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 29,
+            "drawingNo": "SG1-AC1-SD-AN02-GF-EX3-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 30,
+            "drawingNo": "SG1-AC1-SD-AN03-GF-EX4-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 31,
+            "drawingNo": "SG1-AC1-SD-AN04-GF-EX6-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "SG1-AC1-SD-GH01-GF-EX1-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "SG1-AC1-SD-GH02-GF-EX7-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "SG1-AC1-SD-MV01-GF-MV1-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "SG1-AC1-SD-MV02-GF-MV2-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "SG1-AC1-SD-MV03-GF-MV3-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "SG1-AC1-SD-MV04-GF-MV4-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z04-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 69,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-OFF-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-OFF-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-OFF-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 72,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515009",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "SG1-AC1-SD-PR01-GF-EX1-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 75,
+            "drawingNo": "SG1-AC1-SD-PR01-GF-EX1-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "SG1-AC1-SD-PR01-GF-EX1-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "SG1-AC1-SD-PR02-GF-EX4-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 78,
+            "drawingNo": "SG1-AC1-SD-PR02-GF-EX4-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "SG1-AC1-SD-PR02-GF-EX4-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "SG1-AC1-SD-PR03-GF-EX7-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 81,
+            "drawingNo": "SG1-AC1-SD-PR03-GF-EX7-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "SG1-AC1-SD-PR03-GF-EX7-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z03-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z03-AR-515004",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z06-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z08-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z09-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z10-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z01-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z02-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z03-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z04-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z05-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z06-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z07-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z08-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z09-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z10-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 112,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z01-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z04-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 114,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z05-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 115,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z08-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 116,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 117,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z01-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 118,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 120,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 121,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515003",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 122,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-EX8-AR-515001",
+            "status": "Not Started"
+          },
+          {
+            "row": 123,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-EX2-AR-515001",
+            "status": "Not Started"
+          },
+          {
+            "row": 124,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-EX5-AR-515001",
+            "status": "Not Started"
+          },
+          {
+            "row": 125,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915001",
+            "status": "Approved"
+          },
+          {
+            "row": 126,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915002",
+            "status": "Approved"
+          },
+          {
+            "row": 127,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915003",
+            "status": "Rejected"
+          },
+          {
+            "row": 128,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915004",
+            "status": "Rejected"
+          },
+          {
+            "row": 129,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915005",
+            "status": "Rejected"
+          },
+          {
+            "row": 130,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915006",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 131,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915007",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 132,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915008",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 133,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915009",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 134,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 135,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515001",
+            "status": "Rejected"
+          },
+          {
+            "row": 136,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515002",
+            "status": "Rejected"
+          },
+          {
+            "row": 137,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 138,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515004",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 139,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515005",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 140,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 141,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515006",
+            "status": "Rejected"
+          },
+          {
+            "row": 142,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515007",
+            "status": "Rejected"
+          },
+          {
+            "row": 143,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX3-AR-215001",
+            "status": "Rejected"
+          },
+          {
+            "row": 144,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515001",
+            "status": "Rejected"
+          },
+          {
+            "row": 145,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515002",
+            "status": "Rejected"
+          },
+          {
+            "row": 146,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 147,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515005",
+            "status": "Rejected"
+          },
+          {
+            "row": 148,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515002",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 149,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 150,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515004",
+            "status": "Rejected"
+          },
+          {
+            "row": 151,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515005",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 152,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515006",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 153,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515007",
+            "status": "Rejected"
+          },
+          {
+            "row": 154,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515008",
+            "status": "Rejected"
+          },
+          {
+            "row": 155,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515009",
+            "status": "Rejected"
+          },
+          {
+            "row": 156,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX9-AR-515010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 157,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 158,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515002",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 159,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515003",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 160,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515004",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 161,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515005",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 162,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515006",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 163,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515007",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 164,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515008",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 165,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515009",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 166,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 167,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 168,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515012",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 169,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515013",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 170,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515014",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 171,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515015",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 172,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515016",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 173,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX3-AR-515001",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 174,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX3-AR-515002",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 175,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX6-AR-515001",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 176,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX6-AR-515002",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 177,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX6-AR-515003",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 178,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX9-AR-515011",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 179,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX9-AR-515012",
+            "status": "Under Preparation"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
+    "dateOfReport": "07/12/2026",
     "totalDwg": 178,
     "statusSummary": {
-      "approved": 115,
+      "approved": 116,
       "approvedWithResub": 0,
-      "submitted": 35,
+      "submitted": 34,
       "rejected": 18,
       "underPrep": 7,
       "pending": 0,
       "notStarted": 3,
       "other": 0
     },
-    "completionPct": 64.6,
+    "completionPct": 65.2,
     "drawings": [
       {
         "row": 2,
@@ -99653,7 +106567,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 118,
         "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515002",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 119,
@@ -99975,8 +106889,8 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "24/11/2025",
     "plannedEndDate": "09/04/2026",
     "actualStartDate": "24/11/2025",
-    "presentDate": "20/11/2026",
-    "periodOfExtension": "7 Months",
+    "presentDate": "07/12/2026",
+    "periodOfExtension": "8 Months",
     "modelers": [
       {
         "name": "OSR 1 (Lead Modeler)",
@@ -103328,21 +110242,354 @@ window.DEFAULT_PROJECTS = {
             "status": "Approved"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH502,503_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "09/04/2026",
+        "periodOfExtension": "8 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 60,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 49,
+          "approvedWithResub": 0,
+          "submitted": 11,
+          "rejected": 0,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 81.7,
+        "modelers": [],
+        "notes": [],
+        "projectInCharge": "Rafael Rodriguez",
+        "projectLead": "Mohammed Shibily",
+        "bimCoordinator": "Ajmal Ashraf",
+        "projectDc": "Rustum",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "24/11/2025",
+        "actualStartDate": "24/11/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50007",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50008",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50009",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 11,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-90001",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40006",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40007",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40008",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40009",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 21,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 22,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50007",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "WAMI-PS79-AC1-SDW-Ci-SB-EXTW-EX-50008",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50009",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50013",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 36,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-90001",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-90002",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40005",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40006",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40007",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40008",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40009",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40012",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 50,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40018",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 56,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-10010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 58,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40020",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 59,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40021",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 60,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40022",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 61,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40023",
+            "status": "Submitted/Under Review"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
-    "totalDwg": 55,
+    "dateOfReport": "07/12/2026",
+    "totalDwg": 60,
     "statusSummary": {
-      "approved": 53,
+      "approved": 49,
       "approvedWithResub": 0,
-      "submitted": 2,
+      "submitted": 11,
       "rejected": 0,
       "underPrep": 0,
       "pending": 0,
       "notStarted": 0,
       "other": 0
     },
-    "completionPct": 96.4,
+    "completionPct": 81.7,
     "drawings": [
       {
         "row": 2,
@@ -103437,12 +110684,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 20,
         "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40010",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 21,
         "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40011",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 22,
@@ -103582,7 +110829,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 49,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40012",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 50,
@@ -103612,12 +110859,37 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 55,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40018",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 56,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40019",
         "status": "Approved"
+      },
+      {
+        "row": 57,
+        "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-10010",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 58,
+        "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40020",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 59,
+        "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40021",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 60,
+        "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40022",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 61,
+        "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40023",
+        "status": "Submitted/Under Review"
       }
     ]
   },
@@ -105729,7 +113001,7 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "19/05/2026",
     "plannedEndDate": "30/06/2026",
     "actualStartDate": "09/06/2026",
-    "presentDate": "20/11/2026",
+    "presentDate": "07/12/2026",
     "periodOfExtension": "5 Months",
     "modelers": [
       {
@@ -106637,9 +113909,87 @@ window.DEFAULT_PROJECTS = {
             "status": "Approved"
           }
         ]
+      },
+      "2026-12-07": {
+        "fileName": "PH521_2026-12-07.xlsx",
+        "dateOfReport": "07/12/2026",
+        "presentDate": "07/12/2026",
+        "plannedEndDate": "30/06/2026",
+        "periodOfExtension": "5 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 9,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 8,
+          "approvedWithResub": 0,
+          "submitted": 0,
+          "rejected": 1,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 88.9,
+        "modelers": [],
+        "notes": [],
+        "projectInCharge": "Ali Hashmi",
+        "projectLead": "Shibily",
+        "bimCoordinator": "Shibily",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "19/05/2026",
+        "actualStartDate": "09/06/2026",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-ALVL-GL-50001",
+            "status": "Rejected"
+          },
+          {
+            "row": 3,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-ALVL-GL-90001",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-TWVL-GL-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-TWVL-GL-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-TWVL-GL-40003",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
+    "dateOfReport": "07/12/2026",
     "totalDwg": 9,
     "statusSummary": {
       "approved": 8,
