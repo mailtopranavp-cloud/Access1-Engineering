@@ -1,10 +1,10 @@
 /**
  * Consolidated Projects for GitHub Pages
- * Generated on: 12/17/2026, 5:25:56 PM
+ * Generated on: 12/23/2026, 4:19:15 PM
  * Total Projects: 13
  */
 
-window.DATA_VERSION = "2026-12-17T13-25-56-158Z";
+window.DATA_VERSION = "2026-12-23T12-19-15-346Z";
 
 window.DEFAULT_PROJECTS = {
   "PH416-Qiddiya Water Theme Park": {
@@ -35544,7 +35544,7 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "05/04/2026",
     "plannedEndDate": "19/08/2026",
     "actualStartDate": "05/04/2026",
-    "presentDate": "11/12/2026",
+    "presentDate": "18/12/2026",
     "periodOfExtension": "4 Months",
     "modelers": [],
     "notes": [
@@ -52294,9 +52294,1405 @@ window.DEFAULT_PROJECTS = {
             "status": "Approved"
           }
         ]
+      },
+      "2026-12-18": {
+        "fileName": "PH486_2026-12-18.xlsx",
+        "dateOfReport": "18/12/2026",
+        "presentDate": "18/12/2026",
+        "plannedEndDate": "19/08/2026",
+        "periodOfExtension": "4 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 272,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 221,
+          "approvedWithResub": 12,
+          "submitted": 4,
+          "rejected": 14,
+          "underPrep": 6,
+          "pending": 15,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 81.3,
+        "modelers": [],
+        "notes": [
+          "20 drawings remaining to complete the engineering, excluding Variations.",
+          "VARI1: Waiting for commercial instructions to proceed with the variations."
+        ],
+        "projectInCharge": "Noufal/Rejoe",
+        "projectLead": "Pranav Prasad",
+        "bimCoordinator": "Abhishek G",
+        "projectDc": "Rustum",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "05/04/2026",
+        "actualStartDate": "05/04/2026",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00010",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 10,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00014",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 12,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-Z00-00-00019",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00014",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00016",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 32,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00017",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00018",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 34,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-U1-00019",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 35,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00014",
+            "status": "Rejected"
+          },
+          {
+            "row": 49,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00015",
+            "status": "Rejected"
+          },
+          {
+            "row": 50,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-F1-00017",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 52,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00003",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 55,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00005",
+            "status": "Rejected"
+          },
+          {
+            "row": 57,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00017",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00014",
+            "status": "Rejected"
+          },
+          {
+            "row": 69,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00019",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-C1-00020",
+            "status": "Rejected"
+          },
+          {
+            "row": 72,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00003",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 75,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00006",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 78,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00009",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 81,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00017",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 86,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00018",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 87,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00019",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 88,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00020",
+            "status": "Rejected"
+          },
+          {
+            "row": 89,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00021",
+            "status": "Rejected"
+          },
+          {
+            "row": 90,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00022",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00023",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00024",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-D1-00025",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00014",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00017",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 112,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00019",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00020",
+            "status": "Approved"
+          },
+          {
+            "row": 114,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00021",
+            "status": "Approved"
+          },
+          {
+            "row": 115,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00022",
+            "status": "Approved"
+          },
+          {
+            "row": 116,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00023",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 117,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-E1-00024",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 118,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 120,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00009",
+            "status": "Rejected"
+          },
+          {
+            "row": 121,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00010",
+            "status": "Rejected"
+          },
+          {
+            "row": 122,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00011",
+            "status": "Rejected"
+          },
+          {
+            "row": 123,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 124,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00013",
+            "status": "Rejected"
+          },
+          {
+            "row": 125,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00014",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 126,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00015",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 127,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00016",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 128,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00017",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 129,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00018",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 130,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00019",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 131,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00020",
+            "status": "Approved"
+          },
+          {
+            "row": 132,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00021",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 133,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00022",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 134,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00023",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 135,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00024",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 136,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00025",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 137,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00027",
+            "status": "Approved"
+          },
+          {
+            "row": 138,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00028",
+            "status": "Approved"
+          },
+          {
+            "row": 139,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00029",
+            "status": "Approved"
+          },
+          {
+            "row": 140,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00030",
+            "status": "Approved"
+          },
+          {
+            "row": 141,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00031",
+            "status": "Approved"
+          },
+          {
+            "row": 142,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00032",
+            "status": "Approved"
+          },
+          {
+            "row": 143,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00033",
+            "status": "Approved"
+          },
+          {
+            "row": 144,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00035",
+            "status": "Approved"
+          },
+          {
+            "row": 145,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00036",
+            "status": "Approved"
+          },
+          {
+            "row": 146,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00037",
+            "status": "Approved"
+          },
+          {
+            "row": 147,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00038",
+            "status": "Approved"
+          },
+          {
+            "row": 148,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00039",
+            "status": "Approved"
+          },
+          {
+            "row": 149,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00040",
+            "status": "Approved"
+          },
+          {
+            "row": 150,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00041",
+            "status": "Approved"
+          },
+          {
+            "row": 151,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00042",
+            "status": "Approved"
+          },
+          {
+            "row": 152,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00043",
+            "status": "Approved"
+          },
+          {
+            "row": 153,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00044",
+            "status": "Approved"
+          },
+          {
+            "row": 154,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00045",
+            "status": "Approved"
+          },
+          {
+            "row": 155,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00046",
+            "status": "Approved"
+          },
+          {
+            "row": 156,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00047",
+            "status": "Approved"
+          },
+          {
+            "row": 157,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00048",
+            "status": "Approved"
+          },
+          {
+            "row": 158,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00049",
+            "status": "Approved"
+          },
+          {
+            "row": 159,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00050",
+            "status": "Approved"
+          },
+          {
+            "row": 160,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00051",
+            "status": "Approved"
+          },
+          {
+            "row": 161,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00052",
+            "status": "Approved"
+          },
+          {
+            "row": 162,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00053",
+            "status": "Approved"
+          },
+          {
+            "row": 163,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00054",
+            "status": "Approved"
+          },
+          {
+            "row": 164,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00055",
+            "status": "Approved"
+          },
+          {
+            "row": 165,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00056",
+            "status": "Approved"
+          },
+          {
+            "row": 166,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00057",
+            "status": "Approved"
+          },
+          {
+            "row": 167,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00058",
+            "status": "Approved"
+          },
+          {
+            "row": 168,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00059",
+            "status": "Approved"
+          },
+          {
+            "row": 169,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00060",
+            "status": "Approved"
+          },
+          {
+            "row": 170,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00061",
+            "status": "Approved"
+          },
+          {
+            "row": 171,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00062",
+            "status": "Approved"
+          },
+          {
+            "row": 172,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00063",
+            "status": "Approved"
+          },
+          {
+            "row": 173,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00064",
+            "status": "Approved"
+          },
+          {
+            "row": 174,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00065",
+            "status": "Approved"
+          },
+          {
+            "row": 175,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00066",
+            "status": "Approved"
+          },
+          {
+            "row": 176,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00067",
+            "status": "Approved"
+          },
+          {
+            "row": 177,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00068",
+            "status": "Approved"
+          },
+          {
+            "row": 178,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00069",
+            "status": "Approved"
+          },
+          {
+            "row": 179,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00070",
+            "status": "Approved"
+          },
+          {
+            "row": 180,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00071",
+            "status": "Approved"
+          },
+          {
+            "row": 181,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00072",
+            "status": "Approved"
+          },
+          {
+            "row": 182,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00073",
+            "status": "Approved"
+          },
+          {
+            "row": 183,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00074",
+            "status": "Approved"
+          },
+          {
+            "row": 184,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00075",
+            "status": "Approved"
+          },
+          {
+            "row": 185,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00076",
+            "status": "Approved"
+          },
+          {
+            "row": 186,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00077",
+            "status": "Approved"
+          },
+          {
+            "row": 187,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00078",
+            "status": "Approved"
+          },
+          {
+            "row": 188,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00079",
+            "status": "Approved"
+          },
+          {
+            "row": 189,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00080",
+            "status": "Approved"
+          },
+          {
+            "row": 190,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00081",
+            "status": "Approved"
+          },
+          {
+            "row": 191,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00082",
+            "status": "Approved"
+          },
+          {
+            "row": 192,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00083",
+            "status": "Approved"
+          },
+          {
+            "row": 193,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00084",
+            "status": "Approved"
+          },
+          {
+            "row": 194,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00085",
+            "status": "Approved"
+          },
+          {
+            "row": 195,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00086",
+            "status": "Approved"
+          },
+          {
+            "row": 196,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00087",
+            "status": "Approved"
+          },
+          {
+            "row": 197,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00089",
+            "status": "Approved"
+          },
+          {
+            "row": 198,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00090",
+            "status": "Approved"
+          },
+          {
+            "row": 199,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00091",
+            "status": "Approved"
+          },
+          {
+            "row": 200,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00092",
+            "status": "Approved"
+          },
+          {
+            "row": 201,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00093",
+            "status": "Approved"
+          },
+          {
+            "row": 202,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00094",
+            "status": "Approved"
+          },
+          {
+            "row": 203,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-J1-00095",
+            "status": "Approved"
+          },
+          {
+            "row": 204,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 205,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 206,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 207,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 208,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 209,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 210,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 211,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 212,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-SPB-K1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 213,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 214,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 215,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 216,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 217,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 218,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 219,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00011",
+            "status": "Approved"
+          },
+          {
+            "row": 220,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00012",
+            "status": "Approved"
+          },
+          {
+            "row": 221,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 222,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00014",
+            "status": "Approved"
+          },
+          {
+            "row": 223,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00015",
+            "status": "Approved"
+          },
+          {
+            "row": 224,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00016",
+            "status": "Approved"
+          },
+          {
+            "row": 225,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00017",
+            "status": "Approved"
+          },
+          {
+            "row": 226,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00018",
+            "status": "Approved"
+          },
+          {
+            "row": 227,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00022",
+            "status": "Approved"
+          },
+          {
+            "row": 228,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00023",
+            "status": "Approved"
+          },
+          {
+            "row": 229,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00024",
+            "status": "Approved"
+          },
+          {
+            "row": 230,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00025",
+            "status": "Approved"
+          },
+          {
+            "row": 231,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00026",
+            "status": "Approved"
+          },
+          {
+            "row": 232,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00027",
+            "status": "Approved"
+          },
+          {
+            "row": 233,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00028",
+            "status": "Approved"
+          },
+          {
+            "row": 234,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00029",
+            "status": "Approved"
+          },
+          {
+            "row": 235,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00030",
+            "status": "Approved"
+          },
+          {
+            "row": 236,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00031",
+            "status": "Approved"
+          },
+          {
+            "row": 237,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00041",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 238,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00042",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 239,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00043",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 240,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00044",
+            "status": "Approved"
+          },
+          {
+            "row": 241,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00045",
+            "status": "Approved"
+          },
+          {
+            "row": 242,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00046",
+            "status": "Approved"
+          },
+          {
+            "row": 243,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00047",
+            "status": "Approved"
+          },
+          {
+            "row": 244,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00048",
+            "status": "Approved"
+          },
+          {
+            "row": 245,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00049",
+            "status": "Approved"
+          },
+          {
+            "row": 246,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00050",
+            "status": "Approved"
+          },
+          {
+            "row": 247,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00051",
+            "status": "Approved"
+          },
+          {
+            "row": 248,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00052",
+            "status": "Approved"
+          },
+          {
+            "row": 249,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00053",
+            "status": "Approved"
+          },
+          {
+            "row": 250,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00054",
+            "status": "Approved"
+          },
+          {
+            "row": 251,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00055",
+            "status": "Approved"
+          },
+          {
+            "row": 252,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00056",
+            "status": "Rejected"
+          },
+          {
+            "row": 253,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00057",
+            "status": "Rejected"
+          },
+          {
+            "row": 254,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00058",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 255,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00059",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 256,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00060",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 257,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00061",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 258,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00062",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 259,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MEC-N1-00063",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 260,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00001",
+            "status": "Approved"
+          },
+          {
+            "row": 261,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00002",
+            "status": "Approved"
+          },
+          {
+            "row": 262,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00003",
+            "status": "Approved"
+          },
+          {
+            "row": 263,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00004",
+            "status": "Approved"
+          },
+          {
+            "row": 264,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00005",
+            "status": "Approved"
+          },
+          {
+            "row": 265,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00006",
+            "status": "Approved"
+          },
+          {
+            "row": 266,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00007",
+            "status": "Approved"
+          },
+          {
+            "row": 267,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00008",
+            "status": "Approved"
+          },
+          {
+            "row": 268,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00013",
+            "status": "Approved"
+          },
+          {
+            "row": 269,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00010",
+            "status": "Approved"
+          },
+          {
+            "row": 270,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00009",
+            "status": "Approved"
+          },
+          {
+            "row": 271,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00011",
+            "status": "Rejected"
+          },
+          {
+            "row": 272,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00014",
+            "status": "Pending(Notes)"
+          },
+          {
+            "row": 273,
+            "drawingNo": "912004-ACC-DRW-SDW-ARC-MSP-T1-00015",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "11/12/2026",
+    "dateOfReport": "18/12/2026",
     "totalDwg": 272,
     "statusSummary": {
       "approved": 221,
@@ -55433,8 +56829,8 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "07/10/2025",
     "plannedEndDate": "02/11/2026",
     "actualStartDate": "07/10/2025",
-    "presentDate": "20/11/2026",
-    "periodOfExtension": "1 Month",
+    "presentDate": "18/12/2026",
+    "periodOfExtension": "2 Months",
     "modelers": [
       {
         "name": "OSR1 (Abhiram)",
@@ -55448,7 +56844,8 @@ window.DEFAULT_PROJECTS = {
       "The BOH staircase railing typical has been resubmitted. Once the drawing is approved, the entire staircase railing drawings will need to be revised.",
       "The L‑angle termination layouts have been rejected due to a discrepancy between our proposed profile and the consultant’s requirement.",
       "VARI1: L‑angle termination (Level 5 to Level 75):  Modeling is in progress. (71 sheets newly added)",
-      "VARI2: Ground Floor Level-LV Staircase Handrails. (1 sheets newly added)"
+      "VARI2: Ground Floor Level-LV Staircase Handrails. (1 sheets newly added)",
+      "VARI3: The  Chandelier Light Support  (1 sheets newly added)"
     ],
     "history": {
       "2026-09-19": {
@@ -68798,21 +70195,1386 @@ window.DEFAULT_PROJECTS = {
             "status": "Rejected"
           }
         ]
+      },
+      "2026-12-18": {
+        "fileName": "PH489_2026-12-18.xlsx",
+        "dateOfReport": "18/12/2026",
+        "presentDate": "18/12/2026",
+        "plannedEndDate": "02/11/2026",
+        "periodOfExtension": "2 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 265,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 170,
+          "approvedWithResub": 7,
+          "submitted": 5,
+          "rejected": 30,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 53,
+          "other": 0
+        },
+        "completionPct": 64.2,
+        "modelers": [],
+        "notes": [
+          "The ceiling hook for heavy duty lights, we have prepared a sketch and shared it with ALEC for discussion with the consultant. This item may result in a variation for us.",
+          "The BOH staircase railing typical has been resubmitted. Once the drawing is approved, the entire staircase railing drawings will need to be revised.",
+          "The L‑angle termination layouts have been rejected due to a discrepancy between our proposed profile and the consultant’s requirement.",
+          "VARI1: L‑angle termination (Level 5 to Level 75):  Modeling is in progress. (71 sheets newly added)",
+          "VARI2: Ground Floor Level-LV Staircase Handrails. (1 sheets newly added)",
+          "VARI3: The  Chandelier Light Support  (1 sheets newly added)"
+        ],
+        "projectInCharge": "Dibin",
+        "projectLead": "Ajmal",
+        "bimCoordinator": "Ajmal",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "07/10/2025",
+        "actualStartDate": "07/10/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5004",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5005",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5007",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5014",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5013",
+            "status": "Not Started"
+          },
+          {
+            "row": 9,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5010",
+            "status": "Rejected"
+          },
+          {
+            "row": 10,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5011",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5012",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5013",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5016",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 14,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4001",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4002",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4003",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-11-ARC-MM-4004",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4012",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-4015",
+            "status": "Rejected"
+          },
+          {
+            "row": 20,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4016",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4017",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4018",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4019",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4020",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4021",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4022",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4023",
+            "status": "Not Started"
+          },
+          {
+            "row": 28,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4025",
+            "status": "Rejected"
+          },
+          {
+            "row": 29,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4026",
+            "status": "Rejected"
+          },
+          {
+            "row": 30,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4027",
+            "status": "Rejected"
+          },
+          {
+            "row": 31,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4028",
+            "status": "Rejected"
+          },
+          {
+            "row": 32,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4029",
+            "status": "Rejected"
+          },
+          {
+            "row": 33,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4030",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 34,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-ZZ-ARC-MM-4031",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4032",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4033",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4034",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 38,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4035",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 39,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4036",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 40,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4037",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 41,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4038",
+            "status": "Rejected"
+          },
+          {
+            "row": 42,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4039",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 43,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4040",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4041",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4042",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4043",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4044",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4045",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4046",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4047",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4048",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4049",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4050",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4051",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4052",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4053",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4054",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4055",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4056",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4057",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4058",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4059",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4061",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4062",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4063",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4064",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4065",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4066",
+            "status": "Approved"
+          },
+          {
+            "row": 69,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4067",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4068",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4069",
+            "status": "Approved"
+          },
+          {
+            "row": 72,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4070",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4071",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 74,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4072",
+            "status": "Approved with Resub."
+          },
+          {
+            "row": 75,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-ZZ-ARC-MM-4060",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-05-ARC-MM-1001",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-05-ARC-MM-1002",
+            "status": "Approved"
+          },
+          {
+            "row": 78,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-06-ARC-MM-1003",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-06-ARC-MM-1004",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-07-ARC-MM-1005",
+            "status": "Approved"
+          },
+          {
+            "row": 81,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-07-ARC-MM-1006",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-08-ARC-MM-1007",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-08-ARC-MM-1008",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-1009",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-1010",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-1011",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-1012",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-13-ARC-MM-1013",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-14-ARC-MM-1014",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-15-ARC-MM-1015",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-16-ARC-MM-1016",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-17-ARC-MM-1017",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-18-ARC-MM-1018",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-19-ARC-MM-1019",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-20-ARC-MM-1020",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-21-ARC-MM-1021",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-22-ARC-MM-1022",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-23-ARC-MM-1023",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-24-ARC-MM-1024",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-25-ARC-MM-1025",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-26-ARC-MM-1026",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-27-ARC-MM-1027",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-28-ARC-MM-1028",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-29-ARC-MM-1029",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-30-ARC-MM-1030",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-31-ARC-MM-1031",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-32-ARC-MM-1032",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-35-ARC-MM-1033",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-36-ARC-MM-1034",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-37-ARC-MM-1035",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-38-ARC-MM-1036",
+            "status": "Approved"
+          },
+          {
+            "row": 112,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-39-ARC-MM-1037",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-40-ARC-MM-1038",
+            "status": "Approved"
+          },
+          {
+            "row": 114,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-41-ARC-MM-1039",
+            "status": "Approved"
+          },
+          {
+            "row": 115,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-42-ARC-MM-1040",
+            "status": "Approved"
+          },
+          {
+            "row": 116,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-43-ARC-MM-1041",
+            "status": "Approved"
+          },
+          {
+            "row": 117,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-44-ARC-MM-1042",
+            "status": "Approved"
+          },
+          {
+            "row": 118,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-45-ARC-MM-1043",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-46-ARC-MM-1044",
+            "status": "Approved"
+          },
+          {
+            "row": 120,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-47-ARC-MM-1045",
+            "status": "Approved"
+          },
+          {
+            "row": 121,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-48-ARC-MM-1046",
+            "status": "Approved"
+          },
+          {
+            "row": 122,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-49-ARC-MM-1047",
+            "status": "Approved"
+          },
+          {
+            "row": 123,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-50-ARC-MM-1048",
+            "status": "Approved"
+          },
+          {
+            "row": 124,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-51-ARC-MM-1049",
+            "status": "Approved"
+          },
+          {
+            "row": 125,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-52-ARC-MM-1050",
+            "status": "Approved"
+          },
+          {
+            "row": 126,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-53-ARC-MM-1051",
+            "status": "Approved"
+          },
+          {
+            "row": 127,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-56-ARC-MM-1052",
+            "status": "Approved"
+          },
+          {
+            "row": 128,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-57-ARC-MM-1053",
+            "status": "Approved"
+          },
+          {
+            "row": 129,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-58-ARC-MM-1054",
+            "status": "Approved"
+          },
+          {
+            "row": 130,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-59-ARC-MM-1055",
+            "status": "Approved"
+          },
+          {
+            "row": 131,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-60-ARC-MM-1056",
+            "status": "Approved"
+          },
+          {
+            "row": 132,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-61-ARC-MM-1057",
+            "status": "Approved"
+          },
+          {
+            "row": 133,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-62-ARC-MM-1058",
+            "status": "Approved"
+          },
+          {
+            "row": 134,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-63-ARC-MM-1059",
+            "status": "Approved"
+          },
+          {
+            "row": 135,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-64-ARC-MM-1060",
+            "status": "Approved"
+          },
+          {
+            "row": 136,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-65-ARC-MM-1061",
+            "status": "Approved"
+          },
+          {
+            "row": 137,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-66-ARC-MM-1062",
+            "status": "Approved"
+          },
+          {
+            "row": 138,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-67-ARC-MM-1063",
+            "status": "Approved"
+          },
+          {
+            "row": 139,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-68-ARC-MM-1064",
+            "status": "Approved"
+          },
+          {
+            "row": 140,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-69-ARC-MM-1065",
+            "status": "Approved"
+          },
+          {
+            "row": 141,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-70-ARC-MM-1066",
+            "status": "Approved"
+          },
+          {
+            "row": 142,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-71-ARC-MM-1067",
+            "status": "Approved"
+          },
+          {
+            "row": 143,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-72-ARC-MM-1068",
+            "status": "Approved"
+          },
+          {
+            "row": 144,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-73-ARC-MM-1069",
+            "status": "Approved"
+          },
+          {
+            "row": 145,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-1070",
+            "status": "Approved"
+          },
+          {
+            "row": 146,
+            "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-5000",
+            "status": "Approved"
+          },
+          {
+            "row": 147,
+            "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-5001",
+            "status": "Approved"
+          },
+          {
+            "row": 148,
+            "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-4002",
+            "status": "Approved"
+          },
+          {
+            "row": 149,
+            "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-4003",
+            "status": "Approved"
+          },
+          {
+            "row": 150,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4073",
+            "status": "Approved"
+          },
+          {
+            "row": 151,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4074",
+            "status": "Approved"
+          },
+          {
+            "row": 152,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4075",
+            "status": "Approved"
+          },
+          {
+            "row": 153,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4076",
+            "status": "Approved"
+          },
+          {
+            "row": 154,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5003",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 155,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4077",
+            "status": "Approved"
+          },
+          {
+            "row": 156,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-05-ARC-MM-4078",
+            "status": "Rejected"
+          },
+          {
+            "row": 157,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-06-ARC-MM-4079",
+            "status": "Rejected"
+          },
+          {
+            "row": 158,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-11-ARC-MM-4080",
+            "status": "Approved"
+          },
+          {
+            "row": 159,
+            "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5015",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 160,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-12-ARC-MM-4081",
+            "status": "Approved"
+          },
+          {
+            "row": 161,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4082",
+            "status": "Approved"
+          },
+          {
+            "row": 162,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-13-ARC-MM-4083",
+            "status": "Approved"
+          },
+          {
+            "row": 163,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4084",
+            "status": "Approved"
+          },
+          {
+            "row": 164,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4085",
+            "status": "Approved"
+          },
+          {
+            "row": 165,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4086",
+            "status": "Approved"
+          },
+          {
+            "row": 166,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4087",
+            "status": "Approved"
+          },
+          {
+            "row": 167,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-33-ARC-MM-4088",
+            "status": "Approved"
+          },
+          {
+            "row": 168,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4089",
+            "status": "Approved"
+          },
+          {
+            "row": 169,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4090",
+            "status": "Approved"
+          },
+          {
+            "row": 170,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4091",
+            "status": "Approved"
+          },
+          {
+            "row": 171,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4092",
+            "status": "Approved"
+          },
+          {
+            "row": 172,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4093",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 173,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4094",
+            "status": "Approved"
+          },
+          {
+            "row": 174,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4095",
+            "status": "Approved"
+          },
+          {
+            "row": 175,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-23-ARC-MM-4096",
+            "status": "Approved"
+          },
+          {
+            "row": 176,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4097",
+            "status": "Approved"
+          },
+          {
+            "row": 177,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4098",
+            "status": "Approved"
+          },
+          {
+            "row": 178,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4099",
+            "status": "Approved"
+          },
+          {
+            "row": 179,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4100",
+            "status": "Approved"
+          },
+          {
+            "row": 180,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4101",
+            "status": "Approved"
+          },
+          {
+            "row": 181,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4102",
+            "status": "Approved"
+          },
+          {
+            "row": 182,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-07-ARC-MM-4103",
+            "status": "Rejected"
+          },
+          {
+            "row": 183,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-08-ARC-MM-4104",
+            "status": "Rejected"
+          },
+          {
+            "row": 184,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-4105",
+            "status": "Rejected"
+          },
+          {
+            "row": 185,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-4106",
+            "status": "Rejected"
+          },
+          {
+            "row": 186,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-11-ARC-MM-4107",
+            "status": "Rejected"
+          },
+          {
+            "row": 187,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-12-ARC-MM-4108",
+            "status": "Rejected"
+          },
+          {
+            "row": 188,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-13-ARC-MM-4109",
+            "status": "Rejected"
+          },
+          {
+            "row": 189,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-14-ARC-MM-4110",
+            "status": "Rejected"
+          },
+          {
+            "row": 190,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-15-ARC-MM-4111",
+            "status": "Rejected"
+          },
+          {
+            "row": 191,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-16-ARC-MM-4112",
+            "status": "Rejected"
+          },
+          {
+            "row": 192,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-17-ARC-MM-4113",
+            "status": "Rejected"
+          },
+          {
+            "row": 193,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-18-ARC-MM-4114",
+            "status": "Rejected"
+          },
+          {
+            "row": 194,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-19-ARC-MM-4115",
+            "status": "Rejected"
+          },
+          {
+            "row": 195,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-20-ARC-MM-4116",
+            "status": "Rejected"
+          },
+          {
+            "row": 196,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-21-ARC-MM-4117",
+            "status": "Rejected"
+          },
+          {
+            "row": 197,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-22-ARC-MM-4118",
+            "status": "Rejected"
+          },
+          {
+            "row": 198,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-23-ARC-MM-4119",
+            "status": "Rejected"
+          },
+          {
+            "row": 199,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-24-ARC-MM-4120",
+            "status": "Rejected"
+          },
+          {
+            "row": 200,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-25-ARC-MM-4121",
+            "status": "Rejected"
+          },
+          {
+            "row": 201,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-26-ARC-MM-4122",
+            "status": "Not Started"
+          },
+          {
+            "row": 202,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-27-ARC-MM-4123",
+            "status": "Not Started"
+          },
+          {
+            "row": 203,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-28-ARC-MM-4124",
+            "status": "Not Started"
+          },
+          {
+            "row": 204,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-29-ARC-MM-4125",
+            "status": "Not Started"
+          },
+          {
+            "row": 205,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4126",
+            "status": "Not Started"
+          },
+          {
+            "row": 206,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4127",
+            "status": "Not Started"
+          },
+          {
+            "row": 207,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4128",
+            "status": "Not Started"
+          },
+          {
+            "row": 208,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4129",
+            "status": "Not Started"
+          },
+          {
+            "row": 209,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4130",
+            "status": "Not Started"
+          },
+          {
+            "row": 210,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4131",
+            "status": "Not Started"
+          },
+          {
+            "row": 211,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4132",
+            "status": "Not Started"
+          },
+          {
+            "row": 212,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4133",
+            "status": "Not Started"
+          },
+          {
+            "row": 213,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4134",
+            "status": "Not Started"
+          },
+          {
+            "row": 214,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4135",
+            "status": "Not Started"
+          },
+          {
+            "row": 215,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4136",
+            "status": "Not Started"
+          },
+          {
+            "row": 216,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4137",
+            "status": "Not Started"
+          },
+          {
+            "row": 217,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4138",
+            "status": "Not Started"
+          },
+          {
+            "row": 218,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4139",
+            "status": "Not Started"
+          },
+          {
+            "row": 219,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4140",
+            "status": "Not Started"
+          },
+          {
+            "row": 220,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4141",
+            "status": "Not Started"
+          },
+          {
+            "row": 221,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4142",
+            "status": "Not Started"
+          },
+          {
+            "row": 222,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4143",
+            "status": "Not Started"
+          },
+          {
+            "row": 223,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4144",
+            "status": "Not Started"
+          },
+          {
+            "row": 224,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4145",
+            "status": "Not Started"
+          },
+          {
+            "row": 225,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4146",
+            "status": "Not Started"
+          },
+          {
+            "row": 226,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4147",
+            "status": "Not Started"
+          },
+          {
+            "row": 227,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4148",
+            "status": "Not Started"
+          },
+          {
+            "row": 228,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4149",
+            "status": "Not Started"
+          },
+          {
+            "row": 229,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4150",
+            "status": "Not Started"
+          },
+          {
+            "row": 230,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4151",
+            "status": "Not Started"
+          },
+          {
+            "row": 231,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4152",
+            "status": "Not Started"
+          },
+          {
+            "row": 232,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4153",
+            "status": "Not Started"
+          },
+          {
+            "row": 233,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4154",
+            "status": "Not Started"
+          },
+          {
+            "row": 234,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4155",
+            "status": "Not Started"
+          },
+          {
+            "row": 235,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4156",
+            "status": "Not Started"
+          },
+          {
+            "row": 236,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4157",
+            "status": "Not Started"
+          },
+          {
+            "row": 237,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4158",
+            "status": "Not Started"
+          },
+          {
+            "row": 238,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4159",
+            "status": "Not Started"
+          },
+          {
+            "row": 239,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4160",
+            "status": "Not Started"
+          },
+          {
+            "row": 240,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4161",
+            "status": "Not Started"
+          },
+          {
+            "row": 241,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4162",
+            "status": "Not Started"
+          },
+          {
+            "row": 242,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4163",
+            "status": "Not Started"
+          },
+          {
+            "row": 243,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4164",
+            "status": "Not Started"
+          },
+          {
+            "row": 244,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4165",
+            "status": "Not Started"
+          },
+          {
+            "row": 245,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4166",
+            "status": "Not Started"
+          },
+          {
+            "row": 246,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4167",
+            "status": "Not Started"
+          },
+          {
+            "row": 247,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4168",
+            "status": "Not Started"
+          },
+          {
+            "row": 248,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4169",
+            "status": "Not Started"
+          },
+          {
+            "row": 249,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4170",
+            "status": "Not Started"
+          },
+          {
+            "row": 250,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4171",
+            "status": "Not Started"
+          },
+          {
+            "row": 251,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4172",
+            "status": "Not Started"
+          },
+          {
+            "row": 252,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-4173",
+            "status": "Approved"
+          },
+          {
+            "row": 253,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4174",
+            "status": "Approved"
+          },
+          {
+            "row": 254,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4175",
+            "status": "Approved"
+          },
+          {
+            "row": 255,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4176",
+            "status": "Approved"
+          },
+          {
+            "row": 256,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4177",
+            "status": "Approved"
+          },
+          {
+            "row": 257,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4178",
+            "status": "Approved"
+          },
+          {
+            "row": 258,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4179",
+            "status": "Approved"
+          },
+          {
+            "row": 259,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4180",
+            "status": "Approved"
+          },
+          {
+            "row": 260,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4181",
+            "status": "Approved"
+          },
+          {
+            "row": 261,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4182",
+            "status": "Approved"
+          },
+          {
+            "row": 262,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4183",
+            "status": "Approved"
+          },
+          {
+            "row": 263,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4184",
+            "status": "Approved"
+          },
+          {
+            "row": 264,
+            "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4185",
+            "status": "Approved"
+          },
+          {
+            "row": 265,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4186",
+            "status": "Approved"
+          },
+          {
+            "row": 266,
+            "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4187",
+            "status": "Rejected"
+          }
+        ]
       }
     },
-    "dateOfReport": "20/11/2026",
-    "totalDwg": 264,
+    "dateOfReport": "18/12/2026",
+    "totalDwg": 265,
     "statusSummary": {
-      "approved": 158,
+      "approved": 170,
       "approvedWithResub": 7,
-      "submitted": 16,
+      "submitted": 5,
       "rejected": 30,
       "underPrep": 0,
       "pending": 0,
       "notStarted": 53,
       "other": 0
     },
-    "completionPct": 59.8,
+    "completionPct": 64.2,
     "drawings": [
       {
         "row": 2,
@@ -68871,1266 +71633,1271 @@ window.DEFAULT_PROJECTS = {
       },
       {
         "row": 13,
+        "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5016",
+        "status": "Submitted/Under Review"
+      },
+      {
+        "row": 14,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4001",
         "status": "Approved"
       },
       {
-        "row": 14,
+        "row": 15,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4002",
         "status": "Approved"
       },
       {
-        "row": 15,
+        "row": 16,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4003",
         "status": "Approved"
       },
       {
-        "row": 16,
+        "row": 17,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-11-ARC-MM-4004",
         "status": "Approved"
       },
       {
-        "row": 17,
+        "row": 18,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4012",
         "status": "Approved"
       },
       {
-        "row": 18,
+        "row": 19,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-4015",
         "status": "Rejected"
       },
       {
-        "row": 19,
+        "row": 20,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4016",
         "status": "Approved"
       },
       {
-        "row": 20,
+        "row": 21,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4017",
         "status": "Approved"
       },
       {
-        "row": 21,
+        "row": 22,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4018",
         "status": "Approved"
       },
       {
-        "row": 22,
+        "row": 23,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4019",
         "status": "Approved"
       },
       {
-        "row": 23,
+        "row": 24,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4020",
         "status": "Approved"
       },
       {
-        "row": 24,
+        "row": 25,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4021",
         "status": "Approved"
       },
       {
-        "row": 25,
+        "row": 26,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4022",
         "status": "Approved"
       },
       {
-        "row": 26,
+        "row": 27,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4023",
         "status": "Not Started"
       },
       {
-        "row": 27,
+        "row": 28,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4025",
         "status": "Rejected"
       },
       {
-        "row": 28,
+        "row": 29,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4026",
         "status": "Rejected"
       },
       {
-        "row": 29,
+        "row": 30,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4027",
         "status": "Rejected"
       },
       {
-        "row": 30,
+        "row": 31,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4028",
         "status": "Rejected"
       },
       {
-        "row": 31,
+        "row": 32,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4029",
         "status": "Rejected"
       },
       {
-        "row": 32,
+        "row": 33,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-4030",
         "status": "Submitted/Under Review"
       },
       {
-        "row": 33,
+        "row": 34,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-ZZ-ARC-MM-4031",
         "status": "Approved"
       },
       {
-        "row": 34,
+        "row": 35,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4032",
         "status": "Approved"
       },
       {
-        "row": 35,
+        "row": 36,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4033",
         "status": "Approved"
       },
       {
-        "row": 36,
+        "row": 37,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4034",
         "status": "Approved with Resub."
       },
       {
-        "row": 37,
+        "row": 38,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4035",
         "status": "Approved with Resub."
       },
       {
-        "row": 38,
+        "row": 39,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4036",
         "status": "Approved with Resub."
       },
       {
-        "row": 39,
+        "row": 40,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4037",
         "status": "Approved with Resub."
       },
       {
-        "row": 40,
+        "row": 41,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4038",
         "status": "Rejected"
       },
       {
-        "row": 41,
+        "row": 42,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4039",
         "status": "Approved with Resub."
       },
       {
-        "row": 42,
+        "row": 43,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4040",
         "status": "Approved"
       },
       {
-        "row": 43,
+        "row": 44,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4041",
         "status": "Approved"
       },
       {
-        "row": 44,
+        "row": 45,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4042",
         "status": "Approved"
       },
       {
-        "row": 45,
+        "row": 46,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4043",
         "status": "Approved"
       },
       {
-        "row": 46,
+        "row": 47,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4044",
         "status": "Approved"
       },
       {
-        "row": 47,
+        "row": 48,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4045",
         "status": "Approved"
       },
       {
-        "row": 48,
+        "row": 49,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4046",
         "status": "Approved"
       },
       {
-        "row": 49,
+        "row": 50,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4047",
         "status": "Approved"
       },
       {
-        "row": 50,
+        "row": 51,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4048",
         "status": "Approved"
       },
       {
-        "row": 51,
+        "row": 52,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4049",
         "status": "Approved"
       },
       {
-        "row": 52,
+        "row": 53,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4050",
         "status": "Approved"
       },
       {
-        "row": 53,
+        "row": 54,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4051",
         "status": "Approved"
       },
       {
-        "row": 54,
+        "row": 55,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4052",
         "status": "Approved"
       },
       {
-        "row": 55,
+        "row": 56,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4053",
         "status": "Approved"
       },
       {
-        "row": 56,
+        "row": 57,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4054",
         "status": "Approved"
       },
       {
-        "row": 57,
+        "row": 58,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4055",
         "status": "Approved"
       },
       {
-        "row": 58,
+        "row": 59,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4056",
         "status": "Approved"
       },
       {
-        "row": 59,
+        "row": 60,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4057",
         "status": "Approved"
       },
       {
-        "row": 60,
+        "row": 61,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4058",
         "status": "Approved"
       },
       {
-        "row": 61,
+        "row": 62,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4059",
         "status": "Approved"
       },
       {
-        "row": 62,
+        "row": 63,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4061",
         "status": "Approved"
       },
       {
-        "row": 63,
+        "row": 64,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4062",
         "status": "Approved"
       },
       {
-        "row": 64,
+        "row": 65,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4063",
         "status": "Approved"
       },
       {
-        "row": 65,
+        "row": 66,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4064",
         "status": "Approved"
       },
       {
-        "row": 66,
+        "row": 67,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4065",
         "status": "Approved"
       },
       {
-        "row": 67,
+        "row": 68,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4066",
         "status": "Approved"
       },
       {
-        "row": 68,
+        "row": 69,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4067",
         "status": "Approved"
       },
       {
-        "row": 69,
+        "row": 70,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4068",
         "status": "Approved"
       },
       {
-        "row": 70,
+        "row": 71,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4069",
         "status": "Approved"
       },
       {
-        "row": 71,
+        "row": 72,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4070",
         "status": "Approved"
       },
       {
-        "row": 72,
+        "row": 73,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4071",
         "status": "Approved with Resub."
       },
       {
-        "row": 73,
+        "row": 74,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-4072",
         "status": "Approved with Resub."
       },
       {
-        "row": 74,
+        "row": 75,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-ZZ-ARC-MM-4060",
         "status": "Approved"
       },
       {
-        "row": 75,
+        "row": 76,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-05-ARC-MM-1001",
         "status": "Approved"
       },
       {
-        "row": 76,
+        "row": 77,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-05-ARC-MM-1002",
         "status": "Approved"
       },
       {
-        "row": 77,
+        "row": 78,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-06-ARC-MM-1003",
         "status": "Approved"
       },
       {
-        "row": 78,
+        "row": 79,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-06-ARC-MM-1004",
         "status": "Approved"
       },
       {
-        "row": 79,
+        "row": 80,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-07-ARC-MM-1005",
         "status": "Approved"
       },
       {
-        "row": 80,
+        "row": 81,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-07-ARC-MM-1006",
         "status": "Approved"
       },
       {
-        "row": 81,
+        "row": 82,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-08-ARC-MM-1007",
         "status": "Approved"
       },
       {
-        "row": 82,
+        "row": 83,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-08-ARC-MM-1008",
         "status": "Approved"
       },
       {
-        "row": 83,
+        "row": 84,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-1009",
         "status": "Approved"
       },
       {
-        "row": 84,
+        "row": 85,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-1010",
         "status": "Approved"
       },
       {
-        "row": 85,
+        "row": 86,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-1011",
         "status": "Approved"
       },
       {
-        "row": 86,
+        "row": 87,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-1012",
         "status": "Approved"
       },
       {
-        "row": 87,
+        "row": 88,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-13-ARC-MM-1013",
         "status": "Approved"
       },
       {
-        "row": 88,
+        "row": 89,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-14-ARC-MM-1014",
         "status": "Approved"
       },
       {
-        "row": 89,
+        "row": 90,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-15-ARC-MM-1015",
         "status": "Approved"
       },
       {
-        "row": 90,
+        "row": 91,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-16-ARC-MM-1016",
         "status": "Approved"
       },
       {
-        "row": 91,
+        "row": 92,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-17-ARC-MM-1017",
         "status": "Approved"
       },
       {
-        "row": 92,
+        "row": 93,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-18-ARC-MM-1018",
         "status": "Approved"
       },
       {
-        "row": 93,
+        "row": 94,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-19-ARC-MM-1019",
         "status": "Approved"
       },
       {
-        "row": 94,
+        "row": 95,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-20-ARC-MM-1020",
         "status": "Approved"
       },
       {
-        "row": 95,
+        "row": 96,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-21-ARC-MM-1021",
         "status": "Approved"
       },
       {
-        "row": 96,
+        "row": 97,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-22-ARC-MM-1022",
         "status": "Approved"
       },
       {
-        "row": 97,
+        "row": 98,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-23-ARC-MM-1023",
         "status": "Approved"
       },
       {
-        "row": 98,
+        "row": 99,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-24-ARC-MM-1024",
         "status": "Approved"
       },
       {
-        "row": 99,
+        "row": 100,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-25-ARC-MM-1025",
         "status": "Approved"
       },
       {
-        "row": 100,
+        "row": 101,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-26-ARC-MM-1026",
         "status": "Approved"
       },
       {
-        "row": 101,
+        "row": 102,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-27-ARC-MM-1027",
         "status": "Approved"
       },
       {
-        "row": 102,
+        "row": 103,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-28-ARC-MM-1028",
         "status": "Approved"
       },
       {
-        "row": 103,
+        "row": 104,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-29-ARC-MM-1029",
         "status": "Approved"
       },
       {
-        "row": 104,
+        "row": 105,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-30-ARC-MM-1030",
         "status": "Approved"
       },
       {
-        "row": 105,
+        "row": 106,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-31-ARC-MM-1031",
         "status": "Approved"
       },
       {
-        "row": 106,
+        "row": 107,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-32-ARC-MM-1032",
         "status": "Approved"
       },
       {
-        "row": 107,
+        "row": 108,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-35-ARC-MM-1033",
         "status": "Approved"
       },
       {
-        "row": 108,
+        "row": 109,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-36-ARC-MM-1034",
         "status": "Approved"
       },
       {
-        "row": 109,
+        "row": 110,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-37-ARC-MM-1035",
         "status": "Approved"
       },
       {
-        "row": 110,
+        "row": 111,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-38-ARC-MM-1036",
         "status": "Approved"
       },
       {
-        "row": 111,
+        "row": 112,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-39-ARC-MM-1037",
         "status": "Approved"
       },
       {
-        "row": 112,
+        "row": 113,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-40-ARC-MM-1038",
         "status": "Approved"
       },
       {
-        "row": 113,
+        "row": 114,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-41-ARC-MM-1039",
         "status": "Approved"
       },
       {
-        "row": 114,
+        "row": 115,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-42-ARC-MM-1040",
         "status": "Approved"
       },
       {
-        "row": 115,
+        "row": 116,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-43-ARC-MM-1041",
         "status": "Approved"
       },
       {
-        "row": 116,
+        "row": 117,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-44-ARC-MM-1042",
         "status": "Approved"
       },
       {
-        "row": 117,
+        "row": 118,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-45-ARC-MM-1043",
         "status": "Approved"
       },
       {
-        "row": 118,
+        "row": 119,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-46-ARC-MM-1044",
         "status": "Approved"
       },
       {
-        "row": 119,
+        "row": 120,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-47-ARC-MM-1045",
         "status": "Approved"
       },
       {
-        "row": 120,
+        "row": 121,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-48-ARC-MM-1046",
         "status": "Approved"
       },
       {
-        "row": 121,
+        "row": 122,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-49-ARC-MM-1047",
         "status": "Approved"
       },
       {
-        "row": 122,
+        "row": 123,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-50-ARC-MM-1048",
         "status": "Approved"
       },
       {
-        "row": 123,
+        "row": 124,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-51-ARC-MM-1049",
         "status": "Approved"
       },
       {
-        "row": 124,
+        "row": 125,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-52-ARC-MM-1050",
         "status": "Approved"
       },
       {
-        "row": 125,
+        "row": 126,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-53-ARC-MM-1051",
         "status": "Approved"
       },
       {
-        "row": 126,
+        "row": 127,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-56-ARC-MM-1052",
         "status": "Approved"
       },
       {
-        "row": 127,
+        "row": 128,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-57-ARC-MM-1053",
         "status": "Approved"
       },
       {
-        "row": 128,
+        "row": 129,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-58-ARC-MM-1054",
         "status": "Approved"
       },
       {
-        "row": 129,
+        "row": 130,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-59-ARC-MM-1055",
         "status": "Approved"
       },
       {
-        "row": 130,
+        "row": 131,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-60-ARC-MM-1056",
         "status": "Approved"
       },
       {
-        "row": 131,
+        "row": 132,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-61-ARC-MM-1057",
         "status": "Approved"
       },
       {
-        "row": 132,
+        "row": 133,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-62-ARC-MM-1058",
         "status": "Approved"
       },
       {
-        "row": 133,
+        "row": 134,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-63-ARC-MM-1059",
         "status": "Approved"
       },
       {
-        "row": 134,
+        "row": 135,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-64-ARC-MM-1060",
         "status": "Approved"
       },
       {
-        "row": 135,
+        "row": 136,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-65-ARC-MM-1061",
         "status": "Approved"
       },
       {
-        "row": 136,
+        "row": 137,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-66-ARC-MM-1062",
         "status": "Approved"
       },
       {
-        "row": 137,
+        "row": 138,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-67-ARC-MM-1063",
         "status": "Approved"
       },
       {
-        "row": 138,
+        "row": 139,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-68-ARC-MM-1064",
         "status": "Approved"
       },
       {
-        "row": 139,
+        "row": 140,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-69-ARC-MM-1065",
         "status": "Approved"
       },
       {
-        "row": 140,
+        "row": 141,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-70-ARC-MM-1066",
         "status": "Approved"
       },
       {
-        "row": 141,
+        "row": 142,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-71-ARC-MM-1067",
         "status": "Approved"
       },
       {
-        "row": 142,
+        "row": 143,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-72-ARC-MM-1068",
         "status": "Approved"
       },
       {
-        "row": 143,
+        "row": 144,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-73-ARC-MM-1069",
         "status": "Approved"
       },
       {
-        "row": 144,
+        "row": 145,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-02-ARC-MM-1070",
         "status": "Approved"
       },
       {
-        "row": 145,
+        "row": 146,
         "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-5000",
         "status": "Approved"
       },
       {
-        "row": 146,
+        "row": 147,
         "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-5001",
         "status": "Approved"
       },
       {
-        "row": 147,
+        "row": 148,
         "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-4002",
         "status": "Approved"
       },
       {
-        "row": 148,
+        "row": 149,
         "drawingNo": "CMO-AC1-DS17-SDW-MKU-19-IND-MM-4003",
         "status": "Approved"
       },
       {
-        "row": 149,
+        "row": 150,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4073",
         "status": "Approved"
       },
       {
-        "row": 150,
+        "row": 151,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4074",
         "status": "Approved"
       },
       {
-        "row": 151,
+        "row": 152,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4075",
         "status": "Approved"
       },
       {
-        "row": 152,
+        "row": 153,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4076",
         "status": "Approved"
       },
       {
-        "row": 153,
+        "row": 154,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5003",
         "status": "Submitted/Under Review"
       },
       {
-        "row": 154,
+        "row": 155,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4077",
         "status": "Approved"
       },
       {
-        "row": 155,
+        "row": 156,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-05-ARC-MM-4078",
         "status": "Rejected"
       },
       {
-        "row": 156,
+        "row": 157,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-06-ARC-MM-4079",
         "status": "Rejected"
       },
       {
-        "row": 157,
+        "row": 158,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-11-ARC-MM-4080",
         "status": "Approved"
       },
       {
-        "row": 158,
+        "row": 159,
         "drawingNo": "CMO-AC1-DS17-SDW-PTW-ZZ-ARC-MM-5015",
         "status": "Submitted/Under Review"
       },
       {
-        "row": 159,
+        "row": 160,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-12-ARC-MM-4081",
         "status": "Approved"
       },
       {
-        "row": 160,
+        "row": 161,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4082",
         "status": "Approved"
       },
       {
-        "row": 161,
+        "row": 162,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-13-ARC-MM-4083",
         "status": "Approved"
       },
       {
-        "row": 162,
+        "row": 163,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4084",
         "status": "Approved"
       },
       {
-        "row": 163,
+        "row": 164,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4085",
         "status": "Approved"
       },
       {
-        "row": 164,
+        "row": 165,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4086",
         "status": "Approved"
       },
       {
-        "row": 165,
+        "row": 166,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4087",
         "status": "Approved"
       },
       {
-        "row": 166,
+        "row": 167,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-33-ARC-MM-4088",
         "status": "Approved"
       },
       {
-        "row": 167,
+        "row": 168,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4089",
         "status": "Approved"
       },
       {
-        "row": 168,
+        "row": 169,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4090",
         "status": "Approved"
       },
       {
-        "row": 169,
+        "row": 170,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4091",
         "status": "Approved"
       },
       {
-        "row": 170,
+        "row": 171,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4092",
         "status": "Approved"
       },
       {
-        "row": 171,
+        "row": 172,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4093",
-        "status": "Approved"
+        "status": "Submitted/Under Review"
       },
       {
-        "row": 172,
+        "row": 173,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4094",
         "status": "Approved"
       },
       {
-        "row": 173,
+        "row": 174,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4095",
         "status": "Approved"
       },
       {
-        "row": 174,
+        "row": 175,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-23-ARC-MM-4096",
         "status": "Approved"
       },
       {
-        "row": 175,
+        "row": 176,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4097",
         "status": "Approved"
       },
       {
-        "row": 176,
+        "row": 177,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4098",
         "status": "Approved"
       },
       {
-        "row": 177,
+        "row": 178,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4099",
         "status": "Approved"
       },
       {
-        "row": 178,
+        "row": 179,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4100",
         "status": "Approved"
       },
       {
-        "row": 179,
+        "row": 180,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4101",
         "status": "Approved"
       },
       {
-        "row": 180,
+        "row": 181,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4102",
         "status": "Approved"
       },
       {
-        "row": 181,
+        "row": 182,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-07-ARC-MM-4103",
         "status": "Rejected"
       },
       {
-        "row": 182,
+        "row": 183,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-08-ARC-MM-4104",
         "status": "Rejected"
       },
       {
-        "row": 183,
+        "row": 184,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-09-ARC-MM-4105",
         "status": "Rejected"
       },
       {
-        "row": 184,
+        "row": 185,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-4106",
         "status": "Rejected"
       },
       {
-        "row": 185,
+        "row": 186,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-11-ARC-MM-4107",
         "status": "Rejected"
       },
       {
-        "row": 186,
+        "row": 187,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-12-ARC-MM-4108",
         "status": "Rejected"
       },
       {
-        "row": 187,
+        "row": 188,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-13-ARC-MM-4109",
         "status": "Rejected"
       },
       {
-        "row": 188,
+        "row": 189,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-14-ARC-MM-4110",
         "status": "Rejected"
       },
       {
-        "row": 189,
+        "row": 190,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-15-ARC-MM-4111",
         "status": "Rejected"
       },
       {
-        "row": 190,
+        "row": 191,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-16-ARC-MM-4112",
         "status": "Rejected"
       },
       {
-        "row": 191,
+        "row": 192,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-17-ARC-MM-4113",
         "status": "Rejected"
       },
       {
-        "row": 192,
+        "row": 193,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-18-ARC-MM-4114",
         "status": "Rejected"
       },
       {
-        "row": 193,
+        "row": 194,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-19-ARC-MM-4115",
         "status": "Rejected"
       },
       {
-        "row": 194,
+        "row": 195,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-20-ARC-MM-4116",
         "status": "Rejected"
       },
       {
-        "row": 195,
+        "row": 196,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-21-ARC-MM-4117",
         "status": "Rejected"
       },
       {
-        "row": 196,
+        "row": 197,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-22-ARC-MM-4118",
         "status": "Rejected"
       },
       {
-        "row": 197,
+        "row": 198,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-23-ARC-MM-4119",
         "status": "Rejected"
       },
       {
-        "row": 198,
+        "row": 199,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-24-ARC-MM-4120",
         "status": "Rejected"
       },
       {
-        "row": 199,
+        "row": 200,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-25-ARC-MM-4121",
         "status": "Rejected"
       },
       {
-        "row": 200,
+        "row": 201,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-26-ARC-MM-4122",
         "status": "Not Started"
       },
       {
-        "row": 201,
+        "row": 202,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-27-ARC-MM-4123",
         "status": "Not Started"
       },
       {
-        "row": 202,
+        "row": 203,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-28-ARC-MM-4124",
         "status": "Not Started"
       },
       {
-        "row": 203,
+        "row": 204,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-29-ARC-MM-4125",
         "status": "Not Started"
       },
       {
-        "row": 204,
+        "row": 205,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4126",
         "status": "Not Started"
       },
       {
-        "row": 205,
+        "row": 206,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4127",
         "status": "Not Started"
       },
       {
-        "row": 206,
+        "row": 207,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4128",
         "status": "Not Started"
       },
       {
-        "row": 207,
+        "row": 208,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4129",
         "status": "Not Started"
       },
       {
-        "row": 208,
+        "row": 209,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4130",
         "status": "Not Started"
       },
       {
-        "row": 209,
+        "row": 210,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4131",
         "status": "Not Started"
       },
       {
-        "row": 210,
+        "row": 211,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4132",
         "status": "Not Started"
       },
       {
-        "row": 211,
+        "row": 212,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4133",
         "status": "Not Started"
       },
       {
-        "row": 212,
+        "row": 213,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4134",
         "status": "Not Started"
       },
       {
-        "row": 213,
+        "row": 214,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4135",
         "status": "Not Started"
       },
       {
-        "row": 214,
+        "row": 215,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4136",
         "status": "Not Started"
       },
       {
-        "row": 215,
+        "row": 216,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4137",
         "status": "Not Started"
       },
       {
-        "row": 216,
+        "row": 217,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4138",
         "status": "Not Started"
       },
       {
-        "row": 217,
+        "row": 218,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4139",
         "status": "Not Started"
       },
       {
-        "row": 218,
+        "row": 219,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4140",
         "status": "Not Started"
       },
       {
-        "row": 219,
+        "row": 220,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4141",
         "status": "Not Started"
       },
       {
-        "row": 220,
+        "row": 221,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4142",
         "status": "Not Started"
       },
       {
-        "row": 221,
+        "row": 222,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4143",
         "status": "Not Started"
       },
       {
-        "row": 222,
+        "row": 223,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4144",
         "status": "Not Started"
       },
       {
-        "row": 223,
+        "row": 224,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4145",
         "status": "Not Started"
       },
       {
-        "row": 224,
+        "row": 225,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4146",
         "status": "Not Started"
       },
       {
-        "row": 225,
+        "row": 226,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4147",
         "status": "Not Started"
       },
       {
-        "row": 226,
+        "row": 227,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4148",
         "status": "Not Started"
       },
       {
-        "row": 227,
+        "row": 228,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4149",
         "status": "Not Started"
       },
       {
-        "row": 228,
+        "row": 229,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4150",
         "status": "Not Started"
       },
       {
-        "row": 229,
+        "row": 230,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4151",
         "status": "Not Started"
       },
       {
-        "row": 230,
+        "row": 231,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4152",
         "status": "Not Started"
       },
       {
-        "row": 231,
+        "row": 232,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4153",
         "status": "Not Started"
       },
       {
-        "row": 232,
+        "row": 233,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4154",
         "status": "Not Started"
       },
       {
-        "row": 233,
+        "row": 234,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4155",
         "status": "Not Started"
       },
       {
-        "row": 234,
+        "row": 235,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4156",
         "status": "Not Started"
       },
       {
-        "row": 235,
+        "row": 236,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4157",
         "status": "Not Started"
       },
       {
-        "row": 236,
+        "row": 237,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4158",
         "status": "Not Started"
       },
       {
-        "row": 237,
+        "row": 238,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4159",
         "status": "Not Started"
       },
       {
-        "row": 238,
+        "row": 239,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4160",
         "status": "Not Started"
       },
       {
-        "row": 239,
+        "row": 240,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4161",
         "status": "Not Started"
       },
       {
-        "row": 240,
+        "row": 241,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4162",
         "status": "Not Started"
       },
       {
-        "row": 241,
+        "row": 242,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4163",
         "status": "Not Started"
       },
       {
-        "row": 242,
+        "row": 243,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4164",
         "status": "Not Started"
       },
       {
-        "row": 243,
+        "row": 244,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4165",
         "status": "Not Started"
       },
       {
-        "row": 244,
+        "row": 245,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4166",
         "status": "Not Started"
       },
       {
-        "row": 245,
+        "row": 246,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4167",
         "status": "Not Started"
       },
       {
-        "row": 246,
+        "row": 247,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4168",
         "status": "Not Started"
       },
       {
-        "row": 247,
+        "row": 248,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4169",
         "status": "Not Started"
       },
       {
-        "row": 248,
+        "row": 249,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4170",
         "status": "Not Started"
       },
       {
-        "row": 249,
+        "row": 250,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4171",
         "status": "Not Started"
       },
       {
-        "row": 250,
+        "row": 251,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4172",
         "status": "Not Started"
       },
       {
-        "row": 251,
+        "row": 252,
         "drawingNo": "CMO-AC1-DS17-SDW-TWR-10-ARC-MM-4173",
         "status": "Approved"
       },
       {
-        "row": 252,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4174",
-        "status": "Submitted/Under Review"
-      },
-      {
         "row": 253,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4175",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4174",
+        "status": "Approved"
       },
       {
         "row": 254,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4176",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4175",
+        "status": "Approved"
       },
       {
         "row": 255,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4177",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4176",
+        "status": "Approved"
       },
       {
         "row": 256,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4178",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4177",
+        "status": "Approved"
       },
       {
         "row": 257,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4179",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4178",
+        "status": "Approved"
       },
       {
         "row": 258,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4180",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4179",
+        "status": "Approved"
       },
       {
         "row": 259,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4181",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4180",
+        "status": "Approved"
       },
       {
         "row": 260,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4182",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4181",
+        "status": "Approved"
       },
       {
         "row": 261,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4183",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4182",
+        "status": "Approved"
       },
       {
         "row": 262,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4184",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4183",
+        "status": "Approved"
       },
       {
         "row": 263,
-        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4185",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4184",
+        "status": "Approved"
       },
       {
         "row": 264,
-        "drawingNo": "CMO-AC1-DS17-SDW-PDM-ZZ-ARC-MM-4186",
-        "status": "Submitted/Under Review"
+        "drawingNo": "CMO-AC1-DS17-SDW-TWR-ZZ-ARC-MM-4185",
+        "status": "Approved"
       },
       {
         "row": 265,
+        "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4186",
+        "status": "Approved"
+      },
+      {
+        "row": 266,
         "drawingNo": "CMO-AC1-DS17-SDW-PDM-GF-ARC-MM-4187",
         "status": "Rejected"
       }
@@ -99796,7 +102563,7 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "10/10/2025",
     "plannedEndDate": "20/01/2026",
     "actualStartDate": "10/10/2025",
-    "presentDate": "11/12/2026",
+    "presentDate": "18/12/2026",
     "periodOfExtension": "11 Months",
     "modelers": [
       {
@@ -112828,21 +115595,962 @@ window.DEFAULT_PROJECTS = {
             "status": "Under Preparation"
           }
         ]
+      },
+      "2026-12-18": {
+        "fileName": "PH497_2026-12-18.xlsx",
+        "dateOfReport": "18/12/2026",
+        "presentDate": "18/12/2026",
+        "plannedEndDate": "20/01/2026",
+        "periodOfExtension": "11 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 178,
+        "resourceCount": 2,
+        "statusSummary": {
+          "approved": 120,
+          "approvedWithResub": 0,
+          "submitted": 13,
+          "rejected": 35,
+          "underPrep": 7,
+          "pending": 0,
+          "notStarted": 3,
+          "other": 0
+        },
+        "completionPct": 67.4,
+        "modelers": [
+          {
+            "name": "OSR3 (Shasina)",
+            "role": "BIM Modeler",
+            "dateOfJoin": "[25/04/2025]",
+            "active": true
+          },
+          {
+            "name": "OSR5 (Vishnu)",
+            "role": "BIM Modeler",
+            "dateOfJoin": "[29/01/2026]",
+            "active": true
+          }
+        ],
+        "notes": [
+          "ELV Gate package rejected by the consultant due to lack of MTS approval.",
+          "As-built drawings started. No. 10 Ready for submission.",
+          "3 Approved MMW drawings revised & resubmitted due to changes in ALEC STR model",
+          "Pedestrian gate drawings are being revised based on the latest updates from ALEC."
+        ],
+        "projectInCharge": "Rejoe/Ali Hashmi/Rob",
+        "projectLead": "Pranav Prasad",
+        "bimCoordinator": "Pranav Prasad",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "10/10/2025",
+        "actualStartDate": "10/10/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-000-AR-915001",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-000-AR-915002",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915004",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915005",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915006",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915007",
+            "status": "Approved"
+          },
+          {
+            "row": 11,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915008",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915009",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915010",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-915011",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-000-AR-915003",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 21,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 22,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "SG1-AC1-SD-SWID-RF-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "SG1-AC1-SD-AN01-GF-EX1-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "SG1-AC1-SD-AN02-GF-EX3-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "SG1-AC1-SD-AN03-GF-EX4-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "SG1-AC1-SD-AN04-GF-EX6-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "SG1-AC1-SD-GH01-GF-EX1-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "SG1-AC1-SD-GH02-GF-EX7-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "SG1-AC1-SD-MV01-GF-MV1-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "SG1-AC1-SD-MV02-GF-MV2-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "SG1-AC1-SD-MV03-GF-MV3-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "SG1-AC1-SD-MV04-GF-MV4-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z04-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z01-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z02-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z03-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z04-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 62,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 63,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 64,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z05-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 65,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 66,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 67,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 68,
+            "drawingNo": "SG1-AC1-SD-SWID-L1-Z07-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 69,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-OFF-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 70,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-OFF-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 71,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-OFF-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 72,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515009",
+            "status": "Approved"
+          },
+          {
+            "row": 73,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 74,
+            "drawingNo": "SG1-AC1-SD-PR01-GF-EX1-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 75,
+            "drawingNo": "SG1-AC1-SD-PR01-GF-EX1-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 76,
+            "drawingNo": "SG1-AC1-SD-PR01-GF-EX1-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 77,
+            "drawingNo": "SG1-AC1-SD-PR02-GF-EX4-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 78,
+            "drawingNo": "SG1-AC1-SD-PR02-GF-EX4-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 79,
+            "drawingNo": "SG1-AC1-SD-PR02-GF-EX4-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 80,
+            "drawingNo": "SG1-AC1-SD-PR03-GF-EX7-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 81,
+            "drawingNo": "SG1-AC1-SD-PR03-GF-EX7-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 82,
+            "drawingNo": "SG1-AC1-SD-PR03-GF-EX7-AR-215003",
+            "status": "Approved"
+          },
+          {
+            "row": 83,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z03-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 84,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z03-AR-515004",
+            "status": "Approved"
+          },
+          {
+            "row": 85,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215004",
+            "status": "Approved"
+          },
+          {
+            "row": 86,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215005",
+            "status": "Approved"
+          },
+          {
+            "row": 87,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 88,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 89,
+            "drawingNo": "SG1-AC1-SD-SG1A-ML-Z01-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 90,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z01-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 91,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z02-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 92,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z03-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 93,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z04-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 94,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z05-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 95,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z06-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 96,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z07-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 97,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z08-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 98,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z09-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 99,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z10-AR-215001",
+            "status": "Approved"
+          },
+          {
+            "row": 100,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z01-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 101,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z02-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 102,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z03-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 103,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z04-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 104,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z05-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 105,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z06-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 106,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z07-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 107,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z08-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 108,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z09-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 109,
+            "drawingNo": "SG1-AC1-SD-SG1A-GF-Z10-AR-215002",
+            "status": "Approved"
+          },
+          {
+            "row": 110,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 111,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 112,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z01-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 113,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z04-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 114,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z05-AR-515001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 115,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z08-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 116,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 117,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z01-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 118,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515002",
+            "status": "Approved"
+          },
+          {
+            "row": 119,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z09-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 120,
+            "drawingNo": "SG1-AC1-SD-SWID-ML-000-AR-515001",
+            "status": "Approved"
+          },
+          {
+            "row": 121,
+            "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515003",
+            "status": "Approved"
+          },
+          {
+            "row": 122,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-EX8-AR-515001",
+            "status": "Not Started"
+          },
+          {
+            "row": 123,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-EX2-AR-515001",
+            "status": "Not Started"
+          },
+          {
+            "row": 124,
+            "drawingNo": "SG1-AC1-SD-SWID-GF-EX5-AR-515001",
+            "status": "Not Started"
+          },
+          {
+            "row": 125,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915001",
+            "status": "Approved"
+          },
+          {
+            "row": 126,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915002",
+            "status": "Approved"
+          },
+          {
+            "row": 127,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915003",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 128,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915004",
+            "status": "Rejected"
+          },
+          {
+            "row": 129,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915005",
+            "status": "Rejected"
+          },
+          {
+            "row": 130,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915006",
+            "status": "Rejected"
+          },
+          {
+            "row": 131,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915007",
+            "status": "Rejected"
+          },
+          {
+            "row": 132,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915008",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 133,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915009",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 134,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 135,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515001",
+            "status": "Rejected"
+          },
+          {
+            "row": 136,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515002",
+            "status": "Rejected"
+          },
+          {
+            "row": 137,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 138,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515004",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 139,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515005",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 140,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 141,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515006",
+            "status": "Rejected"
+          },
+          {
+            "row": 142,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX1-AR-515007",
+            "status": "Rejected"
+          },
+          {
+            "row": 143,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX3-AR-215001",
+            "status": "Rejected"
+          },
+          {
+            "row": 144,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515001",
+            "status": "Rejected"
+          },
+          {
+            "row": 145,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515002",
+            "status": "Rejected"
+          },
+          {
+            "row": 146,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 147,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX4-AR-515005",
+            "status": "Rejected"
+          },
+          {
+            "row": 148,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515002",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 149,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 150,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515004",
+            "status": "Rejected"
+          },
+          {
+            "row": 151,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515005",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 152,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515006",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 153,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515007",
+            "status": "Rejected"
+          },
+          {
+            "row": 154,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515008",
+            "status": "Rejected"
+          },
+          {
+            "row": 155,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX7-AR-515009",
+            "status": "Rejected"
+          },
+          {
+            "row": 156,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX9-AR-515010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 157,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515001",
+            "status": "Rejected"
+          },
+          {
+            "row": 158,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515002",
+            "status": "Rejected"
+          },
+          {
+            "row": 159,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515003",
+            "status": "Rejected"
+          },
+          {
+            "row": 160,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515004",
+            "status": "Rejected"
+          },
+          {
+            "row": 161,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515005",
+            "status": "Rejected"
+          },
+          {
+            "row": 162,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515006",
+            "status": "Rejected"
+          },
+          {
+            "row": 163,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515007",
+            "status": "Rejected"
+          },
+          {
+            "row": 164,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515008",
+            "status": "Rejected"
+          },
+          {
+            "row": 165,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515009",
+            "status": "Rejected"
+          },
+          {
+            "row": 166,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515010",
+            "status": "Rejected"
+          },
+          {
+            "row": 167,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515011",
+            "status": "Rejected"
+          },
+          {
+            "row": 168,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515012",
+            "status": "Rejected"
+          },
+          {
+            "row": 169,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515013",
+            "status": "Rejected"
+          },
+          {
+            "row": 170,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515014",
+            "status": "Rejected"
+          },
+          {
+            "row": 171,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515015",
+            "status": "Rejected"
+          },
+          {
+            "row": 172,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515016",
+            "status": "Rejected"
+          },
+          {
+            "row": 173,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX3-AR-515001",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 174,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX3-AR-515002",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 175,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX6-AR-515001",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 176,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX6-AR-515002",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 177,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX6-AR-515003",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 178,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX9-AR-515011",
+            "status": "Under Preparation"
+          },
+          {
+            "row": 179,
+            "drawingNo": "SG1-AC1-SD-EXWS-GF-EX9-AR-515012",
+            "status": "Under Preparation"
+          }
+        ]
       }
     },
-    "dateOfReport": "11/12/2026",
+    "dateOfReport": "18/12/2026",
     "totalDwg": 178,
     "statusSummary": {
-      "approved": 116,
+      "approved": 120,
       "approvedWithResub": 0,
-      "submitted": 34,
-      "rejected": 18,
+      "submitted": 13,
+      "rejected": 35,
       "underPrep": 7,
       "pending": 0,
       "notStarted": 3,
       "other": 0
     },
-    "completionPct": 65.2,
+    "completionPct": 67.4,
     "drawings": [
       {
         "row": 2,
@@ -112977,17 +116685,17 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 28,
         "drawingNo": "SG1-AC1-SD-AN01-GF-EX1-AR-515001",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 29,
         "drawingNo": "SG1-AC1-SD-AN02-GF-EX3-AR-515001",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 30,
         "drawingNo": "SG1-AC1-SD-AN03-GF-EX4-AR-515001",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 31,
@@ -113442,7 +117150,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 121,
         "drawingNo": "SG1-AC1-SD-SG1A-RF-Z03-AR-515003",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 122,
@@ -113472,7 +117180,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 127,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915003",
-        "status": "Rejected"
+        "status": "Submitted/Under Review"
       },
       {
         "row": 128,
@@ -113487,12 +117195,12 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 130,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915006",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 131,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-915007",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 132,
@@ -113622,82 +117330,82 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 157,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515001",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 158,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515002",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 159,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515003",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 160,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515004",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 161,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515005",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 162,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515006",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 163,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515007",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 164,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515008",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 165,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515009",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 166,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515010",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 167,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515011",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 168,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515012",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 169,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515013",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 170,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515014",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 171,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515015",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 172,
         "drawingNo": "SG1-AC1-SD-EXWS-GF-000-AR-515016",
-        "status": "Submitted/Under Review"
+        "status": "Rejected"
       },
       {
         "row": 173,
@@ -113749,7 +117457,7 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "24/11/2025",
     "plannedEndDate": "09/04/2026",
     "actualStartDate": "24/11/2025",
-    "presentDate": "11/12/2026",
+    "presentDate": "18/12/2026",
     "periodOfExtension": "8 Months",
     "modelers": [
       {
@@ -113766,7 +117474,7 @@ window.DEFAULT_PROJECTS = {
       }
     ],
     "notes": [
-      "1 RFI open with Consultant"
+      "3 RFI open with Consultant"
     ],
     "history": {
       "2026-09-19": {
@@ -117770,21 +121478,356 @@ window.DEFAULT_PROJECTS = {
             "status": "Submitted/Under Review"
           }
         ]
+      },
+      "2026-12-18": {
+        "fileName": "PH502,503_2026-12-18.xlsx",
+        "dateOfReport": "18/12/2026",
+        "presentDate": "18/12/2026",
+        "plannedEndDate": "09/04/2026",
+        "periodOfExtension": "8 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 60,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 57,
+          "approvedWithResub": 0,
+          "submitted": 3,
+          "rejected": 0,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 95,
+        "modelers": [],
+        "notes": [
+          "3 RFI open with Consultant"
+        ],
+        "projectInCharge": "Rafael Rodriguez",
+        "projectLead": "Mohammed Shibily",
+        "bimCoordinator": "Ajmal Ashraf",
+        "projectDc": "Rustum",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "24/11/2025",
+        "actualStartDate": "24/11/2025",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 3,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50007",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50008",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-50009",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 11,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-90001",
+            "status": "Approved"
+          },
+          {
+            "row": 12,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 13,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 14,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 15,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 16,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40006",
+            "status": "Approved"
+          },
+          {
+            "row": 17,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40007",
+            "status": "Approved"
+          },
+          {
+            "row": 18,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40008",
+            "status": "Approved"
+          },
+          {
+            "row": 19,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40009",
+            "status": "Approved"
+          },
+          {
+            "row": 20,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40010",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 21,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40011",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 22,
+            "drawingNo": "WAMI-EX09-AC1-SDW-CI-SB-EXTW-EX-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 23,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50001",
+            "status": "Approved"
+          },
+          {
+            "row": 24,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50002",
+            "status": "Approved"
+          },
+          {
+            "row": 25,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50003",
+            "status": "Approved"
+          },
+          {
+            "row": 26,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50004",
+            "status": "Approved"
+          },
+          {
+            "row": 27,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50005",
+            "status": "Approved"
+          },
+          {
+            "row": 28,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50006",
+            "status": "Approved"
+          },
+          {
+            "row": 29,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50007",
+            "status": "Approved"
+          },
+          {
+            "row": 30,
+            "drawingNo": "WAMI-PS79-AC1-SDW-Ci-SB-EXTW-EX-50008",
+            "status": "Approved"
+          },
+          {
+            "row": 31,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50009",
+            "status": "Approved"
+          },
+          {
+            "row": 32,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50010",
+            "status": "Approved"
+          },
+          {
+            "row": 33,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50011",
+            "status": "Approved"
+          },
+          {
+            "row": 34,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50012",
+            "status": "Approved"
+          },
+          {
+            "row": 35,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50013",
+            "status": "Approved"
+          },
+          {
+            "row": 36,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-90001",
+            "status": "Approved"
+          },
+          {
+            "row": 37,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-90002",
+            "status": "Approved"
+          },
+          {
+            "row": 38,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 39,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 40,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 41,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 42,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40005",
+            "status": "Approved"
+          },
+          {
+            "row": 43,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40006",
+            "status": "Approved"
+          },
+          {
+            "row": 44,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40007",
+            "status": "Approved"
+          },
+          {
+            "row": 45,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40008",
+            "status": "Approved"
+          },
+          {
+            "row": 46,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40009",
+            "status": "Approved"
+          },
+          {
+            "row": 47,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40010",
+            "status": "Approved"
+          },
+          {
+            "row": 48,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40011",
+            "status": "Approved"
+          },
+          {
+            "row": 49,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40012",
+            "status": "Approved"
+          },
+          {
+            "row": 50,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40013",
+            "status": "Approved"
+          },
+          {
+            "row": 51,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40014",
+            "status": "Approved"
+          },
+          {
+            "row": 52,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40015",
+            "status": "Approved"
+          },
+          {
+            "row": 53,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40016",
+            "status": "Approved"
+          },
+          {
+            "row": 54,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40017",
+            "status": "Approved"
+          },
+          {
+            "row": 55,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40018",
+            "status": "Approved"
+          },
+          {
+            "row": 56,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40019",
+            "status": "Approved"
+          },
+          {
+            "row": 57,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-10010",
+            "status": "Approved"
+          },
+          {
+            "row": 58,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40020",
+            "status": "Approved"
+          },
+          {
+            "row": 59,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40021",
+            "status": "Approved"
+          },
+          {
+            "row": 60,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40022",
+            "status": "Approved"
+          },
+          {
+            "row": 61,
+            "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40023",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "11/12/2026",
+    "dateOfReport": "18/12/2026",
     "totalDwg": 60,
     "statusSummary": {
-      "approved": 49,
+      "approved": 57,
       "approvedWithResub": 0,
-      "submitted": 11,
+      "submitted": 3,
       "rejected": 0,
       "underPrep": 0,
       "pending": 0,
       "notStarted": 0,
       "other": 0
     },
-    "completionPct": 81.7,
+    "completionPct": 95,
     "drawings": [
       {
         "row": 2,
@@ -117954,7 +121997,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 35,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-50013",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 36,
@@ -118024,7 +122067,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 49,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40012",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 50,
@@ -118054,7 +122097,7 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 55,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40018",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 56,
@@ -118064,27 +122107,27 @@ window.DEFAULT_PROJECTS = {
       {
         "row": 57,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-10010",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 58,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40020",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 59,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40021",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 60,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40022",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       },
       {
         "row": 61,
         "drawingNo": "WAMI-PS79-AC1-SDW-CI-SB-EXTW-EX-40023",
-        "status": "Submitted/Under Review"
+        "status": "Approved"
       }
     ]
   },
@@ -120196,8 +124239,8 @@ window.DEFAULT_PROJECTS = {
     "plannedStartDate": "19/05/2026",
     "plannedEndDate": "30/06/2026",
     "actualStartDate": "09/06/2026",
-    "presentDate": "11/12/2026",
-    "periodOfExtension": "5 Months",
+    "presentDate": "18/12/2026",
+    "periodOfExtension": "6 Months",
     "modelers": [
       {
         "name": "OSR 1 (Lead Modeler)",
@@ -121260,9 +125303,87 @@ window.DEFAULT_PROJECTS = {
             "status": "Approved"
           }
         ]
+      },
+      "2026-12-18": {
+        "fileName": "PH521_2026-12-18.xlsx",
+        "dateOfReport": "18/12/2026",
+        "presentDate": "18/12/2026",
+        "plannedEndDate": "30/06/2026",
+        "periodOfExtension": "6 Months",
+        "monthYearLabel": "Dec, 26",
+        "totalDwg": 9,
+        "resourceCount": 0,
+        "statusSummary": {
+          "approved": 8,
+          "approvedWithResub": 0,
+          "submitted": 1,
+          "rejected": 0,
+          "underPrep": 0,
+          "pending": 0,
+          "notStarted": 0,
+          "other": 0
+        },
+        "completionPct": 88.9,
+        "modelers": [],
+        "notes": [],
+        "projectInCharge": "Ali Hashmi",
+        "projectLead": "Shibily",
+        "bimCoordinator": "Shibily",
+        "projectDc": "Romeo",
+        "procurement": "NA",
+        "estimation": "NA",
+        "plannedStartDate": "19/05/2026",
+        "actualStartDate": "09/06/2026",
+        "drawings": [
+          {
+            "row": 2,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-ALVL-GL-50001",
+            "status": "Submitted/Under Review"
+          },
+          {
+            "row": 3,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-ALVL-GL-90001",
+            "status": "Approved"
+          },
+          {
+            "row": 4,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 5,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 6,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40003",
+            "status": "Approved"
+          },
+          {
+            "row": 7,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-PDZ1-GL-40004",
+            "status": "Approved"
+          },
+          {
+            "row": 8,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-TWVL-GL-40001",
+            "status": "Approved"
+          },
+          {
+            "row": 9,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-TWVL-GL-40002",
+            "status": "Approved"
+          },
+          {
+            "row": 10,
+            "drawingNo": "WAMI-PS43-AC1-SDW-AR-SB-TWVL-GL-40003",
+            "status": "Approved"
+          }
+        ]
       }
     },
-    "dateOfReport": "11/12/2026",
+    "dateOfReport": "18/12/2026",
     "totalDwg": 9,
     "statusSummary": {
       "approved": 8,
